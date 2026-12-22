@@ -1,0 +1,53 @@
+<Page x:Class="Themify.App.Pages.BackupPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:c="using:Themify.App.Controls">
+    <ScrollViewer>
+        <StackPanel Padding="32,24,32,32" Spacing="16" MaxWidth="1400">
+            <Grid>
+                <StackPanel Spacing="4">
+                    <TextBlock Text="Backup &amp; Restore" Style="{StaticResource TfDisplayText}" />
+                    <TextBlock Text="Snapshots of your original Windows appearance, recovery, and configuration history." Style="{StaticResource TfSecondaryText}" />
+                </StackPanel>
+                <Button x:Name="BaselineButton" Content="Create baseline" Style="{StaticResource TfAccentButton}" HorizontalAlignment="Right" VerticalAlignment="Center" Click="OnBaseline" />
+            </Grid>
+
+            <Grid ColumnSpacing="16">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="3*" />
+                    <ColumnDefinition Width="2*" />
+                </Grid.ColumnDefinitions>
+                <Border Style="{StaticResource TfCard}">
+                    <StackPanel Spacing="8">
+                        <TextBlock Text="Snapshots" Style="{StaticResource TfSubtitleText}" />
+                        <c:StateView x:Name="SnapState" />
+                        <StackPanel x:Name="Snapshots" Spacing="8" />
+                    </StackPanel>
+                </Border>
+                <Border Grid.Column="1" Style="{StaticResource TfCard}" VerticalAlignment="Top">
+                    <StackPanel Spacing="10">
+                        <StackPanel Orientation="Horizontal" Spacing="8">
+                            <TextBlock Text="Emergency recovery" Style="{StaticResource TfSubtitleText}" />
+                            <c:StatusBadge x:Name="RecoveryBadge" />
+                        </StackPanel>
+                        <TextBlock Style="{StaticResource TfBodyText}" Text="If the desktop ever looks broken, press Ctrl + Alt + Shift + F12. ThemifyRecovery restores every setting the last preview touched, even if Themify isn't running." />
+                        <Border Style="{StaticResource TfKeyChip}" HorizontalAlignment="Left" Padding="10,4">
+                            <TextBlock Text="Ctrl + Alt + Shift + F12" FontWeight="SemiBold" />
+                        </Border>
+                        <TextBlock x:Name="RecoveryText" Style="{StaticResource TfSecondaryText}" />
+                        <ToggleSwitch x:Name="RegisterToggle" Header="Register recovery at startup" Toggled="OnRegisterToggled" />
+                        <TextBlock x:Name="RegisterNote" Style="{StaticResource TfCaptionText}" />
+                    </StackPanel>
+                </Border>
+            </Grid>
+
+            <Border Style="{StaticResource TfCard}">
+                <StackPanel Spacing="8">
+                    <TextBlock Text="Configuration history" Style="{StaticResource TfSubtitleText}" />
+                    <TextBlock Text="Everything Themify changed, newest first. Stored locally in library.db." Style="{StaticResource TfCaptionText}" />
+                    <StackPanel x:Name="History" Spacing="4" />
+                </StackPanel>
+            </Border>
+        </StackPanel>
+    </ScrollViewer>
+</Page>

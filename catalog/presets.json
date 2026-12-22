@@ -1,0 +1,1324 @@
+[
+  {
+    "id": "windows-11-notification-center-styler:(none)",
+    "componentId": "notificationCenter",
+    "displayName": "Default (no theme)",
+    "source": "mod:windows-11-notification-center-styler",
+    "description": "Removes the Windows 11 Notification Center Styler theme and restores the stock look.",
+    "previewUrl": null,
+    "properties": {
+      "mod.windows-11-notification-center-styler.theme": ""
+    }
+  },
+  {
+    "id": "windows-11-notification-center-styler:TranslucentShell",
+    "componentId": "notificationCenter",
+    "displayName": "TranslucentShell",
+    "source": "mod:windows-11-notification-center-styler",
+    "description": "\"TranslucentShell\" theme from Windows 11 Notification Center Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-notification-center-styling-guide/main/Themes/TranslucentShell/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-notification-center-styler.theme": "TranslucentShell"
+    }
+  },
+  {
+    "id": "windows-11-notification-center-styler:Matter",
+    "componentId": "notificationCenter",
+    "displayName": "Matter",
+    "source": "mod:windows-11-notification-center-styler",
+    "description": "\"Matter\" theme from Windows 11 Notification Center Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-notification-center-styling-guide/main/Themes/Matter/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-notification-center-styler.theme": "Matter"
+    }
+  },
+  {
+    "id": "windows-11-notification-center-styler:Unified",
+    "componentId": "notificationCenter",
+    "displayName": "Unified",
+    "source": "mod:windows-11-notification-center-styler",
+    "description": "\"Unified\" theme from Windows 11 Notification Center Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-notification-center-styling-guide/main/Themes/Unified/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-notification-center-styler.theme": "Unified"
+    }
+  },
+  {
+    "id": "windows-11-notification-center-styler:10JumpLists",
+    "componentId": "notificationCenter",
+    "displayName": "10JumpLists",
+    "source": "mod:windows-11-notification-center-styler",
+    "description": "\"10JumpLists\" theme from Windows 11 Notification Center Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-notification-center-styling-guide/main/Themes/10JumpLists/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-notification-center-styler.theme": "10JumpLists"
+    }
+  },
+  {
+    "id": "windows-11-notification-center-styler:WindowGlass",
+    "componentId": "notificationCenter",
+    "displayName": "WindowGlass",
+    "source": "mod:windows-11-notification-center-styler",
+    "description": "\"WindowGlass\" theme from Windows 11 Notification Center Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-notification-center-styling-guide/main/Themes/WindowGlass/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-notification-center-styler.theme": "WindowGlass"
+    }
+  },
+  {
+    "id": "windows-11-notification-center-styler:WindowGlass_variant_alternative",
+    "componentId": "notificationCenter",
+    "displayName": "WindowGlass (Alternative)",
+    "source": "mod:windows-11-notification-center-styler",
+    "description": "\"WindowGlass (Alternative)\" theme from Windows 11 Notification Center Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-notification-center-styling-guide/main/Themes/WindowGlass/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-notification-center-styler.theme": "WindowGlass_variant_alternative"
+    }
+  },
+  {
+    "id": "windows-11-notification-center-styler:Oversimplified&Accentuated",
+    "componentId": "notificationCenter",
+    "displayName": "Oversimplified&Accentuated",
+    "source": "mod:windows-11-notification-center-styler",
+    "description": "\"Oversimplified&Accentuated\" theme from Windows 11 Notification Center Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-notification-center-styling-guide/main/Themes/Oversimplified&Accentuated/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-notification-center-styler.theme": "Oversimplified&Accentuated"
+    }
+  },
+  {
+    "id": "windows-11-notification-center-styler:TintedGlass",
+    "componentId": "notificationCenter",
+    "displayName": "TintedGlass",
+    "source": "mod:windows-11-notification-center-styler",
+    "description": "\"TintedGlass\" theme from Windows 11 Notification Center Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-notification-center-styling-guide/main/Themes/TintedGlass/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-notification-center-styler.theme": "TintedGlass"
+    }
+  },
+  {
+    "id": "windows-11-notification-center-styler:Fluid",
+    "componentId": "notificationCenter",
+    "displayName": "Fluid",
+    "source": "mod:windows-11-notification-center-styler",
+    "description": "\"Fluid\" theme from Windows 11 Notification Center Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-notification-center-styling-guide/main/Themes/Fluid/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-notification-center-styler.theme": "Fluid"
+    }
+  },
+  {
+    "id": "windows-11-notification-center-styler:LiquidGlass",
+    "componentId": "notificationCenter",
+    "displayName": "LiquidGlass",
+    "source": "mod:windows-11-notification-center-styler",
+    "description": "\"LiquidGlass\" theme from Windows 11 Notification Center Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-notification-center-styling-guide/main/Themes/LiquidGlass/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-notification-center-styler.theme": "LiquidGlass"
+    }
+  },
+  {
+    "id": "windows-11-notification-center-styler:BetterControl11",
+    "componentId": "notificationCenter",
+    "displayName": "BetterControl11",
+    "source": "mod:windows-11-notification-center-styler",
+    "description": "\"BetterControl11\" theme from Windows 11 Notification Center Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-notification-center-styling-guide/main/Themes/BetterControl11/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-notification-center-styler.theme": "BetterControl11"
+    }
+  },
+  {
+    "id": "windows-11-notification-center-styler:LayerMicaUI",
+    "componentId": "notificationCenter",
+    "displayName": "LayerMicaUI",
+    "source": "mod:windows-11-notification-center-styler",
+    "description": "\"LayerMicaUI\" theme from Windows 11 Notification Center Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-notification-center-styling-guide/main/Themes/LayerMicaUI/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-notification-center-styler.theme": "LayerMicaUI"
+    }
+  },
+  {
+    "id": "windows-11-notification-center-styler:Borderless",
+    "componentId": "notificationCenter",
+    "displayName": "Borderless",
+    "source": "mod:windows-11-notification-center-styler",
+    "description": "\"Borderless\" theme from Windows 11 Notification Center Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-notification-center-styling-guide/main/Themes/Borderless/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-notification-center-styler.theme": "Borderless"
+    }
+  },
+  {
+    "id": "windows-11-notification-center-styler:Densy",
+    "componentId": "notificationCenter",
+    "displayName": "Densy",
+    "source": "mod:windows-11-notification-center-styler",
+    "description": "\"Densy\" theme from Windows 11 Notification Center Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-notification-center-styling-guide/main/Themes/Densy/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-notification-center-styler.theme": "Densy"
+    }
+  },
+  {
+    "id": "windows-11-notification-center-styler:FrostyGlass",
+    "componentId": "notificationCenter",
+    "displayName": "FrostyGlass",
+    "source": "mod:windows-11-notification-center-styler",
+    "description": "\"FrostyGlass\" theme from Windows 11 Notification Center Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-notification-center-styling-guide/main/Themes/FrostyGlass/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-notification-center-styler.theme": "FrostyGlass"
+    }
+  },
+  {
+    "id": "windows-11-notification-center-styler:OS26 Tahoe Glass",
+    "componentId": "notificationCenter",
+    "displayName": "OS26 Tahoe Glass",
+    "source": "mod:windows-11-notification-center-styler",
+    "description": "\"OS26 Tahoe Glass\" theme from Windows 11 Notification Center Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-notification-center-styling-guide/main/Themes/OS26%20Tahoe%20Glass/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-notification-center-styler.theme": "OS26 Tahoe Glass"
+    }
+  },
+  {
+    "id": "windows-11-notification-center-styler:Command Center",
+    "componentId": "notificationCenter",
+    "displayName": "Command Center",
+    "source": "mod:windows-11-notification-center-styler",
+    "description": "\"Command Center\" theme from Windows 11 Notification Center Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-notification-center-styling-guide/main/Themes/Command%20Center/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-notification-center-styler.theme": "Command Center"
+    }
+  },
+  {
+    "id": "windows-11-start-menu-styler:(none)",
+    "componentId": "startMenu",
+    "displayName": "Default (no theme)",
+    "source": "mod:windows-11-start-menu-styler",
+    "description": "Removes the Windows 11 Start Menu Styler theme and restores the stock look.",
+    "previewUrl": null,
+    "properties": {
+      "mod.windows-11-start-menu-styler.theme": ""
+    }
+  },
+  {
+    "id": "windows-11-start-menu-styler:TranslucentStartMenu",
+    "componentId": "startMenu",
+    "displayName": "TranslucentStartMenu",
+    "source": "mod:windows-11-start-menu-styler",
+    "description": "\"TranslucentStartMenu\" theme from Windows 11 Start Menu Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-start-menu-styling-guide/main/Themes/TranslucentStartMenu/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-start-menu-styler.theme": "TranslucentStartMenu"
+    }
+  },
+  {
+    "id": "windows-11-start-menu-styler:NoRecommendedSection",
+    "componentId": "startMenu",
+    "displayName": "NoRecommendedSection",
+    "source": "mod:windows-11-start-menu-styler",
+    "description": "\"NoRecommendedSection\" theme from Windows 11 Start Menu Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-start-menu-styling-guide/main/Themes/NoRecommendedSection/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-start-menu-styler.theme": "NoRecommendedSection"
+    }
+  },
+  {
+    "id": "windows-11-start-menu-styler:SideBySide",
+    "componentId": "startMenu",
+    "displayName": "SideBySide",
+    "source": "mod:windows-11-start-menu-styler",
+    "description": "\"SideBySide\" theme from Windows 11 Start Menu Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-start-menu-styling-guide/main/Themes/SideBySide/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-start-menu-styler.theme": "SideBySide"
+    }
+  },
+  {
+    "id": "windows-11-start-menu-styler:SideBySide2",
+    "componentId": "startMenu",
+    "displayName": "SideBySide2",
+    "source": "mod:windows-11-start-menu-styler",
+    "description": "\"SideBySide2\" theme from Windows 11 Start Menu Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-start-menu-styling-guide/main/Themes/SideBySide2/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-start-menu-styler.theme": "SideBySide2"
+    }
+  },
+  {
+    "id": "windows-11-start-menu-styler:SideBySideMinimal",
+    "componentId": "startMenu",
+    "displayName": "SideBySideMinimal",
+    "source": "mod:windows-11-start-menu-styler",
+    "description": "\"SideBySideMinimal\" theme from Windows 11 Start Menu Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-start-menu-styling-guide/main/Themes/SideBySideMinimal/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-start-menu-styler.theme": "SideBySideMinimal"
+    }
+  },
+  {
+    "id": "windows-11-start-menu-styler:Down Aero",
+    "componentId": "startMenu",
+    "displayName": "Down Aero",
+    "source": "mod:windows-11-start-menu-styler",
+    "description": "\"Down Aero\" theme from Windows 11 Start Menu Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-start-menu-styling-guide/main/Themes/Down%20Aero/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-start-menu-styler.theme": "Down Aero"
+    }
+  },
+  {
+    "id": "windows-11-start-menu-styler:Windows10",
+    "componentId": "startMenu",
+    "displayName": "Windows10",
+    "source": "mod:windows-11-start-menu-styler",
+    "description": "\"Windows10\" theme from Windows 11 Start Menu Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-start-menu-styling-guide/main/Themes/Windows10/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-start-menu-styler.theme": "Windows10"
+    }
+  },
+  {
+    "id": "windows-11-start-menu-styler:Windows10_variant_Minimal",
+    "componentId": "startMenu",
+    "displayName": "Windows10 (Minimal)",
+    "source": "mod:windows-11-start-menu-styler",
+    "description": "\"Windows10 (Minimal)\" theme from Windows 11 Start Menu Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-start-menu-styling-guide/main/Themes/Windows10/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-start-menu-styler.theme": "Windows10_variant_Minimal"
+    }
+  },
+  {
+    "id": "windows-11-start-menu-styler:Windows11_Metro10",
+    "componentId": "startMenu",
+    "displayName": "Windows11_Metro10",
+    "source": "mod:windows-11-start-menu-styler",
+    "description": "\"Windows11_Metro10\" theme from Windows 11 Start Menu Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-start-menu-styling-guide/main/Themes/Windows11_Metro10/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-start-menu-styler.theme": "Windows11_Metro10"
+    }
+  },
+  {
+    "id": "windows-11-start-menu-styler:Fluent2Inspired",
+    "componentId": "startMenu",
+    "displayName": "Fluent2Inspired",
+    "source": "mod:windows-11-start-menu-styler",
+    "description": "\"Fluent2Inspired\" theme from Windows 11 Start Menu Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-start-menu-styling-guide/main/Themes/Fluent2Inspired/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-start-menu-styler.theme": "Fluent2Inspired"
+    }
+  },
+  {
+    "id": "windows-11-start-menu-styler:RosePine",
+    "componentId": "startMenu",
+    "displayName": "RosePine",
+    "source": "mod:windows-11-start-menu-styler",
+    "description": "\"RosePine\" theme from Windows 11 Start Menu Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-start-menu-styling-guide/main/Themes/RosePine/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-start-menu-styler.theme": "RosePine"
+    }
+  },
+  {
+    "id": "windows-11-start-menu-styler:Windows11_Metro10Minimal",
+    "componentId": "startMenu",
+    "displayName": "Windows11_Metro10Minimal",
+    "source": "mod:windows-11-start-menu-styler",
+    "description": "\"Windows11_Metro10Minimal\" theme from Windows 11 Start Menu Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-start-menu-styling-guide/main/Themes/Windows11_Metro10Minimal/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-start-menu-styler.theme": "Windows11_Metro10Minimal"
+    }
+  },
+  {
+    "id": "windows-11-start-menu-styler:Everblush",
+    "componentId": "startMenu",
+    "displayName": "Everblush",
+    "source": "mod:windows-11-start-menu-styler",
+    "description": "\"Everblush\" theme from Windows 11 Start Menu Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-start-menu-styling-guide/main/Themes/Everblush/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-start-menu-styler.theme": "Everblush"
+    }
+  },
+  {
+    "id": "windows-11-start-menu-styler:SunValley",
+    "componentId": "startMenu",
+    "displayName": "SunValley",
+    "source": "mod:windows-11-start-menu-styler",
+    "description": "\"SunValley\" theme from Windows 11 Start Menu Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-start-menu-styling-guide/main/Themes/SunValley/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-start-menu-styler.theme": "SunValley"
+    }
+  },
+  {
+    "id": "windows-11-start-menu-styler:21996",
+    "componentId": "startMenu",
+    "displayName": "SunValley (Legacy)",
+    "source": "mod:windows-11-start-menu-styler",
+    "description": "\"SunValley (Legacy)\" theme from Windows 11 Start Menu Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-start-menu-styling-guide/main/Themes/21996/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-start-menu-styler.theme": "21996"
+    }
+  },
+  {
+    "id": "windows-11-start-menu-styler:UniMenu",
+    "componentId": "startMenu",
+    "displayName": "UniMenu",
+    "source": "mod:windows-11-start-menu-styler",
+    "description": "\"UniMenu\" theme from Windows 11 Start Menu Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-start-menu-styling-guide/main/Themes/UniMenu/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-start-menu-styler.theme": "UniMenu"
+    }
+  },
+  {
+    "id": "windows-11-start-menu-styler:LegacyFluent",
+    "componentId": "startMenu",
+    "displayName": "LegacyFluent",
+    "source": "mod:windows-11-start-menu-styler",
+    "description": "\"LegacyFluent\" theme from Windows 11 Start Menu Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-start-menu-styling-guide/main/Themes/LegacyFluent/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-start-menu-styler.theme": "LegacyFluent"
+    }
+  },
+  {
+    "id": "windows-11-start-menu-styler:OnlySearch",
+    "componentId": "startMenu",
+    "displayName": "OnlySearch",
+    "source": "mod:windows-11-start-menu-styler",
+    "description": "\"OnlySearch\" theme from Windows 11 Start Menu Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-start-menu-styling-guide/main/Themes/OnlySearch/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-start-menu-styler.theme": "OnlySearch"
+    }
+  },
+  {
+    "id": "windows-11-start-menu-styler:OnlySearch_variant_Minimal",
+    "componentId": "startMenu",
+    "displayName": "OnlySearch (Minimal)",
+    "source": "mod:windows-11-start-menu-styler",
+    "description": "\"OnlySearch (Minimal)\" theme from Windows 11 Start Menu Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-start-menu-styling-guide/main/Themes/OnlySearch/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-start-menu-styler.theme": "OnlySearch_variant_Minimal"
+    }
+  },
+  {
+    "id": "windows-11-start-menu-styler:WindowGlass",
+    "componentId": "startMenu",
+    "displayName": "WindowGlass",
+    "source": "mod:windows-11-start-menu-styler",
+    "description": "\"WindowGlass\" theme from Windows 11 Start Menu Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-start-menu-styling-guide/main/Themes/WindowGlass/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-start-menu-styler.theme": "WindowGlass"
+    }
+  },
+  {
+    "id": "windows-11-start-menu-styler:Fluid",
+    "componentId": "startMenu",
+    "displayName": "Fluid",
+    "source": "mod:windows-11-start-menu-styler",
+    "description": "\"Fluid\" theme from Windows 11 Start Menu Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-start-menu-styling-guide/main/Themes/Fluid/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-start-menu-styler.theme": "Fluid"
+    }
+  },
+  {
+    "id": "windows-11-start-menu-styler:Oversimplified&Accentuated",
+    "componentId": "startMenu",
+    "displayName": "Oversimplified&Accentuated",
+    "source": "mod:windows-11-start-menu-styler",
+    "description": "\"Oversimplified&Accentuated\" theme from Windows 11 Start Menu Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-start-menu-styling-guide/main/Themes/Oversimplified&Accentuated/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-start-menu-styler.theme": "Oversimplified&Accentuated"
+    }
+  },
+  {
+    "id": "windows-11-start-menu-styler:LiquidGlass2",
+    "componentId": "startMenu",
+    "displayName": "LiquidGlass",
+    "source": "mod:windows-11-start-menu-styler",
+    "description": "\"LiquidGlass\" theme from Windows 11 Start Menu Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-start-menu-styling-guide/main/Themes/LiquidGlass2/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-start-menu-styler.theme": "LiquidGlass2"
+    }
+  },
+  {
+    "id": "windows-11-start-menu-styler:LiquidGlass",
+    "componentId": "startMenu",
+    "displayName": "LiquidGlass (Legacy)",
+    "source": "mod:windows-11-start-menu-styler",
+    "description": "\"LiquidGlass (Legacy)\" theme from Windows 11 Start Menu Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-start-menu-styling-guide/main/Themes/LiquidGlass/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-start-menu-styler.theme": "LiquidGlass"
+    }
+  },
+  {
+    "id": "windows-11-start-menu-styler:Windows10X",
+    "componentId": "startMenu",
+    "displayName": "Windows10X",
+    "source": "mod:windows-11-start-menu-styler",
+    "description": "\"Windows10X\" theme from Windows 11 Start Menu Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-start-menu-styling-guide/main/Themes/Windows10X/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-start-menu-styler.theme": "Windows10X"
+    }
+  },
+  {
+    "id": "windows-11-start-menu-styler:TintedGlass",
+    "componentId": "startMenu",
+    "displayName": "TintedGlass",
+    "source": "mod:windows-11-start-menu-styler",
+    "description": "\"TintedGlass\" theme from Windows 11 Start Menu Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-start-menu-styling-guide/main/Themes/TintedGlass/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-start-menu-styler.theme": "TintedGlass"
+    }
+  },
+  {
+    "id": "windows-11-start-menu-styler:LayerMicaUI",
+    "componentId": "startMenu",
+    "displayName": "LayerMicaUI",
+    "source": "mod:windows-11-start-menu-styler",
+    "description": "\"LayerMicaUI\" theme from Windows 11 Start Menu Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-start-menu-styling-guide/main/Themes/LayerMicaUI/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-start-menu-styler.theme": "LayerMicaUI"
+    }
+  },
+  {
+    "id": "windows-11-start-menu-styler:Borderless",
+    "componentId": "startMenu",
+    "displayName": "Borderless",
+    "source": "mod:windows-11-start-menu-styler",
+    "description": "\"Borderless\" theme from Windows 11 Start Menu Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-start-menu-styling-guide/main/Themes/Borderless/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-start-menu-styler.theme": "Borderless"
+    }
+  },
+  {
+    "id": "windows-11-start-menu-styler:Command Center",
+    "componentId": "startMenu",
+    "displayName": "Command Center",
+    "source": "mod:windows-11-start-menu-styler",
+    "description": "\"Command Center\" theme from Windows 11 Start Menu Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-start-menu-styling-guide/main/Themes/Command%20Center/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-start-menu-styler.theme": "Command Center"
+    }
+  },
+  {
+    "id": "windows-11-start-menu-styler:FullScreen",
+    "componentId": "startMenu",
+    "displayName": "FullScreen",
+    "source": "mod:windows-11-start-menu-styler",
+    "description": "\"FullScreen\" theme from Windows 11 Start Menu Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-start-menu-styling-guide/main/Themes/FullScreen/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-start-menu-styler.theme": "FullScreen"
+    }
+  },
+  {
+    "id": "windows-11-start-menu-styler:FrostyGlass",
+    "componentId": "startMenu",
+    "displayName": "FrostyGlass",
+    "source": "mod:windows-11-start-menu-styler",
+    "description": "\"FrostyGlass\" theme from Windows 11 Start Menu Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-start-menu-styling-guide/main/Themes/FrostyGlass/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-start-menu-styler.theme": "FrostyGlass"
+    }
+  },
+  {
+    "id": "windows-11-start-menu-styler:FlyoutStartMenu",
+    "componentId": "startMenu",
+    "displayName": "FlyoutStartMenu",
+    "source": "mod:windows-11-start-menu-styler",
+    "description": "\"FlyoutStartMenu\" theme from Windows 11 Start Menu Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-start-menu-styling-guide/main/Themes/FlyoutStartMenu/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-start-menu-styler.theme": "FlyoutStartMenu"
+    }
+  },
+  {
+    "id": "windows-11-start-menu-styler:OS26 Tahoe App Launcher_variant_DarkCenter",
+    "componentId": "startMenu",
+    "displayName": "OS26 Tahoe App Launcher (Dark, Center)",
+    "source": "mod:windows-11-start-menu-styler",
+    "description": "\"OS26 Tahoe App Launcher (Dark, Center)\" theme from Windows 11 Start Menu Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-start-menu-styling-guide/main/Themes/OS26%20Tahoe%20App%20Launcher/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-start-menu-styler.theme": "OS26 Tahoe App Launcher_variant_DarkCenter"
+    }
+  },
+  {
+    "id": "windows-11-start-menu-styler:OS26 Tahoe App Launcher_variant_DarkBottom",
+    "componentId": "startMenu",
+    "displayName": "OS26 Tahoe App Launcher (Dark, Bottom)",
+    "source": "mod:windows-11-start-menu-styler",
+    "description": "\"OS26 Tahoe App Launcher (Dark, Bottom)\" theme from Windows 11 Start Menu Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-start-menu-styling-guide/main/Themes/OS26%20Tahoe%20App%20Launcher/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-start-menu-styler.theme": "OS26 Tahoe App Launcher_variant_DarkBottom"
+    }
+  },
+  {
+    "id": "windows-11-start-menu-styler:OS26 Tahoe App Launcher_variant_ClearCenter",
+    "componentId": "startMenu",
+    "displayName": "OS26 Tahoe App Launcher (Clear, Center)",
+    "source": "mod:windows-11-start-menu-styler",
+    "description": "\"OS26 Tahoe App Launcher (Clear, Center)\" theme from Windows 11 Start Menu Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-start-menu-styling-guide/main/Themes/OS26%20Tahoe%20App%20Launcher/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-start-menu-styler.theme": "OS26 Tahoe App Launcher_variant_ClearCenter"
+    }
+  },
+  {
+    "id": "windows-11-start-menu-styler:OS26 Tahoe App Launcher_variant_ClearBottom",
+    "componentId": "startMenu",
+    "displayName": "OS26 Tahoe App Launcher (Clear, Bottom)",
+    "source": "mod:windows-11-start-menu-styler",
+    "description": "\"OS26 Tahoe App Launcher (Clear, Bottom)\" theme from Windows 11 Start Menu Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-start-menu-styling-guide/main/Themes/OS26%20Tahoe%20App%20Launcher/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-start-menu-styler.theme": "OS26 Tahoe App Launcher_variant_ClearBottom"
+    }
+  },
+  {
+    "id": "windows-11-start-menu-styler:Raycast",
+    "componentId": "startMenu",
+    "displayName": "Raycast",
+    "source": "mod:windows-11-start-menu-styler",
+    "description": "\"Raycast\" theme from Windows 11 Start Menu Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-start-menu-styling-guide/main/Themes/Raycast/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-start-menu-styler.theme": "Raycast"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:(none)",
+    "componentId": "taskbar",
+    "displayName": "Default (no theme)",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "Removes the Windows 11 Taskbar Styler theme and restores the stock look.",
+    "previewUrl": null,
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": ""
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:TranslucentTaskbar",
+    "componentId": "taskbar",
+    "displayName": "TranslucentTaskbar",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"TranslucentTaskbar\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-taskbar-styling-guide/main/Themes/TranslucentTaskbar/screenshot.png",
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "TranslucentTaskbar"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:DockLike",
+    "componentId": "taskbar",
+    "displayName": "DockLike",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"DockLike\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-taskbar-styling-guide/main/Themes/DockLike/screenshot.png",
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "DockLike"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:SimplyTransparent",
+    "componentId": "taskbar",
+    "displayName": "SimplyTransparent",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"SimplyTransparent\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-taskbar-styling-guide/main/Themes/SimplyTransparent/screenshot.png",
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "SimplyTransparent"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:Squircle",
+    "componentId": "taskbar",
+    "displayName": "Squircle",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"Squircle\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-taskbar-styling-guide/main/Themes/Squircle/screenshot.png",
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "Squircle"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:Matter",
+    "componentId": "taskbar",
+    "displayName": "Matter",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"Matter\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-taskbar-styling-guide/main/Themes/Matter/screenshot.png",
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "Matter"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:WinXP",
+    "componentId": "taskbar",
+    "displayName": "WinXP",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"WinXP\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-taskbar-styling-guide/main/Themes/WinXP/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "WinXP"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:WinXP_variant_Zune",
+    "componentId": "taskbar",
+    "displayName": "WinXP (Zune)",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"WinXP (Zune)\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-taskbar-styling-guide/main/Themes/WinXP/screenshot-small.png",
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "WinXP_variant_Zune"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:Bubbles",
+    "componentId": "taskbar",
+    "displayName": "Bubbles",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"Bubbles\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-taskbar-styling-guide/main/Themes/Bubbles/screenshot.png",
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "Bubbles"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:RosePine",
+    "componentId": "taskbar",
+    "displayName": "RosePine",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"RosePine\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-taskbar-styling-guide/main/Themes/RosePine/screenshot.png",
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "RosePine"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:WinVista",
+    "componentId": "taskbar",
+    "displayName": "WinVista",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"WinVista\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-taskbar-styling-guide/main/Themes/WinVista/screenshot.png",
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "WinVista"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:CleanSlate",
+    "componentId": "taskbar",
+    "displayName": "CleanSlate",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"CleanSlate\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-taskbar-styling-guide/main/Themes/CleanSlate/screenshot.png",
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "CleanSlate"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:Lucent",
+    "componentId": "taskbar",
+    "displayName": "Lucent (Accented Bar)",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"Lucent (Accented Bar)\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-taskbar-styling-guide/main/Themes/Lucent/screenshot.png",
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "Lucent"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:Lucent_variant_Light",
+    "componentId": "taskbar",
+    "displayName": "Lucent (Light Bar)",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"Lucent (Light Bar)\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-taskbar-styling-guide/main/Themes/Lucent/screenshot.png",
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "Lucent_variant_Light"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:SunValley",
+    "componentId": "taskbar",
+    "displayName": "SunValley",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"SunValley\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-taskbar-styling-guide/main/Themes/SunValley/screenshot.png",
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "SunValley"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:21996Taskbar",
+    "componentId": "taskbar",
+    "displayName": "SunValley (Legacy)",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"SunValley (Legacy)\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-taskbar-styling-guide/main/Themes/21996Taskbar/screenshot.png",
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "21996Taskbar"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:BottomDensy",
+    "componentId": "taskbar",
+    "displayName": "BottomDensy",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"BottomDensy\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-taskbar-styling-guide/main/Themes/BottomDensy/screenshot.png",
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "BottomDensy"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:BottomDensy_variant_NoInd",
+    "componentId": "taskbar",
+    "displayName": "BottomDensy (NoInd)",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"BottomDensy (NoInd)\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-taskbar-styling-guide/main/Themes/BottomDensy/screenshot.png",
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "BottomDensy_variant_NoInd"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:TaskbarXII",
+    "componentId": "taskbar",
+    "displayName": "TaskbarXII",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"TaskbarXII\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-taskbar-styling-guide/main/Themes/TaskbarXII/screenshot.png",
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "TaskbarXII"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:xdark",
+    "componentId": "taskbar",
+    "displayName": "xdark",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"xdark\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-taskbar-styling-guide/main/Themes/xdark/screenshot.png",
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "xdark"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:Windows7",
+    "componentId": "taskbar",
+    "displayName": "Windows7",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"Windows7\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-taskbar-styling-guide/main/Themes/Windows7/screenshot.png",
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "Windows7"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:Aeris",
+    "componentId": "taskbar",
+    "displayName": "Aeris",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"Aeris\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-taskbar-styling-guide/main/Themes/Aeris/screenshot.png",
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "Aeris"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:Plasma",
+    "componentId": "taskbar",
+    "displayName": "Plasma",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"Plasma\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-taskbar-styling-guide/main/Themes/Plasma/screenshot.png",
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "Plasma"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:WindowGlass",
+    "componentId": "taskbar",
+    "displayName": "WindowGlass",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"WindowGlass\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-taskbar-styling-guide/main/Themes/WindowGlass/screenshot.png",
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "WindowGlass"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:WindowGlass_variant_Split",
+    "componentId": "taskbar",
+    "displayName": "WindowGlass (Split)",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"WindowGlass (Split)\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-taskbar-styling-guide/main/Themes/WindowGlass/screenshot.png",
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "WindowGlass_variant_Split"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:WindowGlass_variant_FullLength",
+    "componentId": "taskbar",
+    "displayName": "WindowGlass (Full-Length)",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"WindowGlass (Full-Length)\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-taskbar-styling-guide/main/Themes/WindowGlass/screenshot.png",
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "WindowGlass_variant_FullLength"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:Surface",
+    "componentId": "taskbar",
+    "displayName": "Surface",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"Surface\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-taskbar-styling-guide/main/Themes/Surface/screenshot.png",
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "Surface"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:Oversimplified&Accentuated",
+    "componentId": "taskbar",
+    "displayName": "Oversimplified&Accentuated",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"Oversimplified&Accentuated\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-taskbar-styling-guide/main/Themes/Oversimplified&Accentuated/screenshot.png",
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "Oversimplified&Accentuated"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:Luminosity_variant_Dock",
+    "componentId": "taskbar",
+    "displayName": "Luminosity (Dock)",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"Luminosity (Dock)\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-taskbar-styling-guide/main/Themes/Luminosity/screenshot.png",
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "Luminosity_variant_Dock"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:Luminosity_variant_Classic",
+    "componentId": "taskbar",
+    "displayName": "Luminosity (Classic)",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"Luminosity (Classic)\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-taskbar-styling-guide/main/Themes/Luminosity/screenshot.png",
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "Luminosity_variant_Classic"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:Luminosity_variant_Compact",
+    "componentId": "taskbar",
+    "displayName": "Luminosity (Compact)",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"Luminosity (Compact)\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-taskbar-styling-guide/main/Themes/Luminosity/screenshot.png",
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "Luminosity_variant_Compact"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:LayerMicaUI",
+    "componentId": "taskbar",
+    "displayName": "LayerMicaUI",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"LayerMicaUI\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-taskbar-styling-guide/main/Themes/LayerMicaUI/screenshot.png",
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "LayerMicaUI"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:Fluid",
+    "componentId": "taskbar",
+    "displayName": "Fluid",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"Fluid\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-taskbar-styling-guide/main/Themes/Fluid/screenshot.png",
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "Fluid"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:TintedGlass",
+    "componentId": "taskbar",
+    "displayName": "TintedGlass",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"TintedGlass\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-taskbar-styling-guide/main/Themes/TintedGlass/screenshot.png",
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "TintedGlass"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:TaskbarToStatusbar",
+    "componentId": "taskbar",
+    "displayName": "TaskbarToStatusbar",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"TaskbarToStatusbar\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-taskbar-styling-guide/main/Themes/TaskbarToStatusbar/screenshot.png",
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "TaskbarToStatusbar"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:UltraWideFriendly",
+    "componentId": "taskbar",
+    "displayName": "UltraWideFriendly",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"UltraWideFriendly\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-taskbar-styling-guide/main/Themes/UltraWideFriendly/screenshot.png",
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "UltraWideFriendly"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:LiquidGlass2",
+    "componentId": "taskbar",
+    "displayName": "LiquidGlass",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"LiquidGlass\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-taskbar-styling-guide/main/Themes/LiquidGlass2/screenshot.png",
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "LiquidGlass2"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:LiquidGlass",
+    "componentId": "taskbar",
+    "displayName": "LiquidGlass (Legacy)",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"LiquidGlass (Legacy)\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-taskbar-styling-guide/main/Themes/LiquidGlass/screenshot.png",
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "LiquidGlass"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:LiquidGlass_variant_Alternate",
+    "componentId": "taskbar",
+    "displayName": "LiquidGlass (Legacy - Alternate)",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"LiquidGlass (Legacy - Alternate)\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-taskbar-styling-guide/main/Themes/LiquidGlass/screenshot.png",
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "LiquidGlass_variant_Alternate"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:Borderless",
+    "componentId": "taskbar",
+    "displayName": "Borderless",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"Borderless\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-taskbar-styling-guide/main/Themes/Borderless/screenshot.png",
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "Borderless"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:Command_Center",
+    "componentId": "taskbar",
+    "displayName": "Command Center",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"Command Center\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": null,
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "Command_Center"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:FluentGlass",
+    "componentId": "taskbar",
+    "displayName": "FluentGlass",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"FluentGlass\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-taskbar-styling-guide/main/Themes/FluentGlass/screenshot.png",
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "FluentGlass"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:OS26_Liquid_Glass_variant_ClearMacDock",
+    "componentId": "taskbar",
+    "displayName": "OS26 Liquid Glass (Clear MacDock)",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"OS26 Liquid Glass (Clear MacDock)\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": null,
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "OS26_Liquid_Glass_variant_ClearMacDock"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:OS26_Liquid_Glass_variant_ClearMacDockCompact",
+    "componentId": "taskbar",
+    "displayName": "OS26 Liquid Glass (Clear MacDock Compact)",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"OS26 Liquid Glass (Clear MacDock Compact)\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": null,
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "OS26_Liquid_Glass_variant_ClearMacDockCompact"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:OS26_Liquid_Glass_variant_ClearTaskbar",
+    "componentId": "taskbar",
+    "displayName": "OS26 Liquid Glass (Clear Taskbar)",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"OS26 Liquid Glass (Clear Taskbar)\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": null,
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "OS26_Liquid_Glass_variant_ClearTaskbar"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:OS26_Liquid_Glass_variant_DarkMacDock",
+    "componentId": "taskbar",
+    "displayName": "OS26 Liquid Glass (Dark MacDock)",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"OS26 Liquid Glass (Dark MacDock)\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": null,
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "OS26_Liquid_Glass_variant_DarkMacDock"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:OS26_Liquid_Glass_variant_DarkMacDockCompact",
+    "componentId": "taskbar",
+    "displayName": "OS26 Liquid Glass (Dark MacDock Compact)",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"OS26 Liquid Glass (Dark MacDock Compact)\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": null,
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "OS26_Liquid_Glass_variant_DarkMacDockCompact"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:OS26_Liquid_Glass_variant_DarkTaskbar",
+    "componentId": "taskbar",
+    "displayName": "OS26 Liquid Glass (Dark Taskbar)",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"OS26 Liquid Glass (Dark Taskbar)\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": null,
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "OS26_Liquid_Glass_variant_DarkTaskbar"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:FrostyGlass",
+    "componentId": "taskbar",
+    "displayName": "FrostyGlass",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"FrostyGlass\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-taskbar-styling-guide/main/Themes/FrostyGlass/screenshot.png",
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "FrostyGlass"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:FrostedAcrylic",
+    "componentId": "taskbar",
+    "displayName": "FrostedAcrylic",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"FrostedAcrylic\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-taskbar-styling-guide/main/Themes/FrostedAcrylic/screenshot.png",
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "FrostedAcrylic"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:Pills",
+    "componentId": "taskbar",
+    "displayName": "Pills",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"Pills\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-taskbar-styling-guide/main/Themes/Pills/screenshot.png",
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "Pills"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:Blob",
+    "componentId": "taskbar",
+    "displayName": "Blob",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"Blob\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": "https://raw.githubusercontent.com/ramensoftware/windows-11-taskbar-styling-guide/main/Themes/Blob/screenshot.png",
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "Blob"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:Minecraft_Hotbar",
+    "componentId": "taskbar",
+    "displayName": "Minecraft Hotbar",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"Minecraft Hotbar\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": null,
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "Minecraft_Hotbar"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:One_UI_8_5_variant_Dock",
+    "componentId": "taskbar",
+    "displayName": "One UI 8.5 (Dock)",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"One UI 8.5 (Dock)\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": null,
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "One_UI_8_5_variant_Dock"
+    }
+  },
+  {
+    "id": "windows-11-taskbar-styler:One_UI_8_5_variant_Taskbar",
+    "componentId": "taskbar",
+    "displayName": "One UI 8.5 (Taskbar)",
+    "source": "mod:windows-11-taskbar-styler",
+    "description": "\"One UI 8.5 (Taskbar)\" theme from Windows 11 Taskbar Styler.",
+    "previewUrl": null,
+    "properties": {
+      "mod.windows-11-taskbar-styler.theme": "One_UI_8_5_variant_Taskbar"
+    }
+  },
+  {
+    "id": "native:dark-mode",
+    "componentId": "colors",
+    "displayName": "Dark mode",
+    "source": "native",
+    "description": "Apps and Windows shell use the dark color mode.",
+    "previewUrl": null,
+    "properties": {
+      "native.appsUseLightTheme": false,
+      "native.systemUsesLightTheme": false
+    }
+  },
+  {
+    "id": "native:light-mode",
+    "componentId": "colors",
+    "displayName": "Light mode",
+    "source": "native",
+    "description": "Apps and Windows shell use the light color mode.",
+    "previewUrl": null,
+    "properties": {
+      "native.appsUseLightTheme": true,
+      "native.systemUsesLightTheme": true
+    }
+  },
+  {
+    "id": "native:accent-violet",
+    "componentId": "colors",
+    "displayName": "Violet accent",
+    "source": "native",
+    "description": "Sets the Windows accent color to #8B5CF6.",
+    "previewUrl": null,
+    "properties": {
+      "native.accentColor": "#8B5CF6"
+    }
+  },
+  {
+    "id": "native:accent-blue",
+    "componentId": "colors",
+    "displayName": "Blue accent",
+    "source": "native",
+    "description": "Sets the Windows accent color to #0078D4.",
+    "previewUrl": null,
+    "properties": {
+      "native.accentColor": "#0078D4"
+    }
+  },
+  {
+    "id": "native:accent-teal",
+    "componentId": "colors",
+    "displayName": "Teal accent",
+    "source": "native",
+    "description": "Sets the Windows accent color to #0D9488.",
+    "previewUrl": null,
+    "properties": {
+      "native.accentColor": "#0D9488"
+    }
+  },
+  {
+    "id": "native:accent-emerald",
+    "componentId": "colors",
+    "displayName": "Emerald accent",
+    "source": "native",
+    "description": "Sets the Windows accent color to #10B981.",
+    "previewUrl": null,
+    "properties": {
+      "native.accentColor": "#10B981"
+    }
+  },
+  {
+    "id": "native:accent-amber",
+    "componentId": "colors",
+    "displayName": "Amber accent",
+    "source": "native",
+    "description": "Sets the Windows accent color to #F59E0B.",
+    "previewUrl": null,
+    "properties": {
+      "native.accentColor": "#F59E0B"
+    }
+  },
+  {
+    "id": "native:accent-rose",
+    "componentId": "colors",
+    "displayName": "Rose accent",
+    "source": "native",
+    "description": "Sets the Windows accent color to #E11D48.",
+    "previewUrl": null,
+    "properties": {
+      "native.accentColor": "#E11D48"
+    }
+  },
+  {
+    "id": "native:accent-slate",
+    "componentId": "colors",
+    "displayName": "Slate accent",
+    "source": "native",
+    "description": "Sets the Windows accent color to #64748B.",
+    "previewUrl": null,
+    "properties": {
+      "native.accentColor": "#64748B"
+    }
+  }
+]

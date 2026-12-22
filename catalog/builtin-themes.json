@@ -1,0 +1,146 @@
+[
+  {
+    "id": "builtin.violet-glass",
+    "name": "Violet Glass",
+    "description": "WindowGlass taskbar, Start menu and notification center in dark mode with a violet accent.",
+    "category": "Glass",
+    "tags": [
+      "glass",
+      "dark",
+      "violet"
+    ],
+    "presets": [
+      "windows-11-taskbar-styler:WindowGlass",
+      "windows-11-start-menu-styler:WindowGlass",
+      "windows-11-notification-center-styler:WindowGlass",
+      "native:dark-mode",
+      "native:accent-violet"
+    ]
+  },
+  {
+    "id": "builtin.teal-tint",
+    "name": "Teal Tint",
+    "description": "TintedGlass across the shell in dark mode with a teal accent.",
+    "category": "Glass",
+    "tags": [
+      "glass",
+      "tinted",
+      "dark",
+      "teal"
+    ],
+    "presets": [
+      "windows-11-taskbar-styler:TintedGlass",
+      "windows-11-start-menu-styler:TintedGlass",
+      "windows-11-notification-center-styler:TintedGlass",
+      "native:dark-mode",
+      "native:accent-teal"
+    ]
+  },
+  {
+    "id": "builtin.frosted-night",
+    "name": "Frosted Night",
+    "description": "FrostyGlass taskbar, Start menu and notification center in dark mode with a blue accent.",
+    "category": "Glass",
+    "tags": [
+      "frosted",
+      "dark",
+      "blue"
+    ],
+    "presets": [
+      "windows-11-taskbar-styler:FrostyGlass",
+      "windows-11-start-menu-styler:FrostyGlass",
+      "windows-11-notification-center-styler:FrostyGlass",
+      "native:dark-mode",
+      "native:accent-blue"
+    ]
+  },
+  {
+    "id": "builtin.mica-layers",
+    "name": "Mica Layers",
+    "description": "LayerMicaUI across the shell in light mode with a blue accent.",
+    "category": "Minimal",
+    "tags": [
+      "mica",
+      "light",
+      "blue"
+    ],
+    "presets": [
+      "windows-11-taskbar-styler:LayerMicaUI",
+      "windows-11-start-menu-styler:LayerMicaUI",
+      "windows-11-notification-center-styler:LayerMicaUI",
+      "native:light-mode",
+      "native:accent-blue"
+    ]
+  },
+  {
+    "id": "builtin.borderless-slate",
+    "name": "Borderless Slate",
+    "description": "Borderless taskbar, Start menu and notification center in dark mode with a slate accent.",
+    "category": "Minimal",
+    "tags": [
+      "borderless",
+      "dark",
+      "slate"
+    ],
+    "presets": [
+      "windows-11-taskbar-styler:Borderless",
+      "windows-11-start-menu-styler:Borderless",
+      "windows-11-notification-center-styler:Borderless",
+      "native:dark-mode",
+      "native:accent-slate"
+    ]
+  },
+  {
+    "id": "builtin.rose-evening",
+    "name": "Rose Evening",
+    "description": "RosePine taskbar and Start menu in dark mode with a rose accent.",
+    "category": "Color",
+    "tags": [
+      "rosepine",
+      "dark",
+      "rose"
+    ],
+    "presets": [
+      "windows-11-taskbar-styler:RosePine",
+      "windows-11-start-menu-styler:RosePine",
+      "native:dark-mode",
+      "native:accent-rose"
+    ]
+  },
+  {
+    "id": "builtin.liquid-daylight",
+    "name": "Liquid Daylight",
+    "description": "LiquidGlass taskbar, Start menu and notification center in light mode with a blue accent.",
+    "category": "Glass",
+    "tags": [
+      "liquid glass",
+      "light",
+      "blue"
+    ],
+    "presets": [
+      "windows-11-taskbar-styler:LiquidGlass2",
+      "windows-11-start-menu-styler:LiquidGlass2",
+      "windows-11-notification-center-styler:LiquidGlass",
+      "native:light-mode",
+      "native:accent-blue"
+    ]
+  },
+  {
+    "id": "builtin.amber-accent",
+    "name": "Amber Accent",
+    "description": "Oversimplified&Accentuated across the shell in dark mode with an amber accent.",
+    "category": "Color",
+    "tags": [
+      "accented",
+      "dark",
+      "amber"
+    ],
+    "presets": [
+      "windows-11-taskbar-styler:Oversimplified&Accentuated",
+      "windows-11-start-menu-styler:Oversimplified&Accentuated",
+      "windows-11-notification-center-styler:Oversimplified&Accentuated",
+      "native:dark-mode",
+      "native:accent-amber"
+    ]
+  }
+]

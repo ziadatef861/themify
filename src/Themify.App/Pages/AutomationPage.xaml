@@ -1,0 +1,52 @@
+<Page x:Class="Themify.App.Pages.AutomationPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:c="using:Themify.App.Controls">
+    <Grid Padding="32,24,32,24" RowSpacing="16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+        <Grid>
+            <StackPanel Spacing="4">
+                <TextBlock Text="Automation" Style="{StaticResource TfDisplayText}" />
+                <TextBlock Text="Switch themes and utilities by time, color mode, power, apps, monitors, full-screen and gaming." Style="{StaticResource TfSecondaryText}" />
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" Spacing="8" HorizontalAlignment="Right" VerticalAlignment="Center">
+                <Button Content="New rule" Style="{StaticResource TfButton}" Click="OnNew" />
+                <Button x:Name="SaveButton" Content="Save rules" Style="{StaticResource TfAccentButton}" Click="OnSave" />
+            </StackPanel>
+        </Grid>
+        <Border Grid.Row="1" Style="{StaticResource TfCard}">
+            <Grid ColumnSpacing="12">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+                <StackPanel Spacing="2">
+                    <TextBlock Text="Manual override" Style="{StaticResource TfSubtitleText}" />
+                    <TextBlock x:Name="OverrideText" Style="{StaticResource TfSecondaryText}" />
+                </StackPanel>
+                <ToggleSwitch x:Name="OverrideToggle" Grid.Column="1" OnContent="Paused" OffContent="Active" Toggled="OnOverride" AutomationProperties.Name="Pause all rules" />
+            </Grid>
+        </Border>
+        <Grid Grid.Row="2" ColumnSpacing="16">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="380" />
+                <ColumnDefinition />
+            </Grid.ColumnDefinitions>
+            <Border Style="{StaticResource TfCard}" Padding="8">
+                <Grid>
+                    <ListView x:Name="Rules" SelectionChanged="OnRuleSelected" AutomationProperties.Name="Rules" />
+                    <c:StateView x:Name="RulesState" ActionClicked="OnNewFromEmpty" />
+                </Grid>
+            </Border>
+            <Border Grid.Column="1" Style="{StaticResource TfCard}">
+                <ScrollViewer>
+                    <StackPanel x:Name="Editor" Spacing="12" />
+                </ScrollViewer>
+            </Border>
+        </Grid>
+    </Grid>
+</Page>

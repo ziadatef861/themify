@@ -1,0 +1,1 @@
+MinHook v1.3.4 from https://github.com/TsudaKageyu/minhook (tag v1.3.4), unmodified.

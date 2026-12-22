@@ -1,0 +1,3690 @@
+[
+  {
+    "id": "dynamic-island-for-windows",
+    "name": "Dynamic Island for Windows",
+    "description": "A living, breathing pill overlay inspired by iPhone's Dynamic Island. Reacts to media, downloads, clipboard, battery, and more.",
+    "version": "1.4.0",
+    "author": "Himanshu",
+    "license": "MIT",
+    "include": [
+      "windhawk.exe"
+    ],
+    "exclude": [],
+    "settings": [
+      {
+        "key": "Appearance",
+        "title": "Appearance & Position",
+        "description": null,
+        "type": "object",
+        "default": {
+          "Position": "top-center",
+          "TargetMonitor": "primary",
+          "OffsetX": 0,
+          "OffsetY": 0,
+          "SeparateExpandedOffsetY": false,
+          "OffsetYExpanded": 0,
+          "BorderMergedMode": false,
+          "ShapeStyle": "default",
+          "ProgressStyle": "slim",
+          "SpectrumStyle": "bars",
+          "SizeScale": "1.0",
+          "AutoDpiScale": true
+        },
+        "options": [],
+        "children": [
+          {
+            "key": "Position",
+            "title": "Position",
+            "description": "Where the island should appear on your screen.",
+            "type": "string",
+            "default": "top-center",
+            "options": [
+              {
+                "value": "top-center",
+                "label": "Top Center"
+              },
+              {
+                "value": "top-left",
+                "label": "Top Left"
+              },
+              {
+                "value": "top-right",
+                "label": "Top Right"
+              },
+              {
+                "value": "bottom-center",
+                "label": "Bottom Center"
+              },
+              {
+                "value": "bottom-left",
+                "label": "Bottom Left"
+              },
+              {
+                "value": "bottom-right",
+                "label": "Bottom Right"
+              }
+            ],
+            "children": []
+          },
+          {
+            "key": "TargetMonitor",
+            "title": "Target Monitor",
+            "description": "Select the screen to display the island. If a display isn't found, it safely falls back to the Primary Monitor.(Extra Displays are given even if they don't exist because windhawk settings are static)",
+            "type": "string",
+            "default": "primary",
+            "options": [
+              {
+                "value": "primary",
+                "label": "Primary Monitor"
+              },
+              {
+                "value": "1",
+                "label": "Display 1"
+              },
+              {
+                "value": "2",
+                "label": "Display 2"
+              },
+              {
+                "value": "3",
+                "label": "Display 3"
+              },
+              {
+                "value": "4",
+                "label": "Display 4"
+              },
+              {
+                "value": "5",
+                "label": "Display 5"
+              },
+              {
+                "value": "follow",
+                "label": "Follow Mouse (Active Monitor)"
+              }
+            ],
+            "children": []
+          },
+          {
+            "key": "OffsetX",
+            "title": "Offset X",
+            "description": "Adjust the horizontal position (in pixels). Positive values move it right, negative values move it left.",
+            "type": "int",
+            "default": 0,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "OffsetY",
+            "title": "Offset Y",
+            "description": "Adjust the vertical position (in pixels). Positive values move it down, negative values move it up. Applies to every state unless the separate expanded offset below is turned on, in which case this becomes the collapsed/idle offset.",
+            "type": "int",
+            "default": 0,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "SeparateExpandedOffsetY",
+            "title": "Use a separate Offset Y when expanded",
+            "description": "Lets the island sit at one height while collapsed and a different one while expanded. Useful for tucking the idle pill up near the screen edge while keeping the expanded dashboard somewhere comfortable to interact with.",
+            "type": "bool",
+            "default": false,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "OffsetYExpanded",
+            "title": "Offset Y (expanded)",
+            "description": "Vertical position in pixels while the island is expanded. Only used when the separate expanded offset above is on. The island eases between this and Offset Y as it expands and collapses, so the two never snap.",
+            "type": "int",
+            "default": 0,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "BorderMergedMode",
+            "title": "Border-Merged Mode",
+            "description": "Attach the island flush to the top edge of the monitor without a floating gap.",
+            "type": "bool",
+            "default": false,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "ShapeStyle",
+            "title": "Island Shape Style",
+            "description": "Change the overall shape of the island (Pill, Windows 11, or macOS Notch).",
+            "type": "string",
+            "default": "default",
+            "options": [
+              {
+                "value": "default",
+                "label": "Default (Apple Pill)"
+              },
+              {
+                "value": "w11",
+                "label": "Windows 11 (Rounded Box)"
+              },
+              {
+                "value": "notch",
+                "label": "macOS Notch (Top Edge Flush)"
+              }
+            ],
+            "children": []
+          },
+          {
+            "key": "ProgressStyle",
+            "title": "Progress bar style",
+            "description": "Look of the song progress bar in the expanded media player. Wavy and Squiggle animate while music is playing and flatten when paused.",
+            "type": "string",
+            "default": "slim",
+            "options": [
+              {
+                "value": "slim",
+                "label": "Slim (classic bar)"
+              },
+              {
+                "value": "wavy",
+                "label": "Wavy"
+              },
+              {
+                "value": "squiggle",
+                "label": "Squiggle (slower, subtler wave)"
+              },
+              {
+                "value": "bar",
+                "label": "Bar (thick bar with a line thumb)"
+              }
+            ],
+            "children": []
+          },
+          {
+            "key": "SpectrumStyle",
+            "title": "Audio spectrum style",
+            "description": "Look of the live audio visualizer next to the album art (collapsed pill and expanded player). Pulse Orb, Plasma Thread and Peak Matrix use a real frequency analysis of the system audio, and each plays its own animation when the track changes.",
+            "type": "string",
+            "default": "bars",
+            "options": [
+              {
+                "value": "bars",
+                "label": "Classic Bars"
+              },
+              {
+                "value": "led",
+                "label": "Peak Matrix"
+              },
+              {
+                "value": "plasma",
+                "label": "Plasma Thread"
+              },
+              {
+                "value": "orb",
+                "label": "Pulse Orb"
+              }
+            ],
+            "children": []
+          },
+          {
+            "key": "SizeScale",
+            "title": "Size scale",
+            "description": "Makes the entire island and its contents larger or smaller.",
+            "type": "string",
+            "default": "1.0",
+            "options": [
+              {
+                "value": "0.8",
+                "label": "0.8x"
+              },
+              {
+                "value": "1.0",
+                "label": "1.0x"
+              },
+              {
+                "value": "1.2",
+                "label": "1.2x"
+              },
+              {
+                "value": "1.5",
+                "label": "1.5x"
+              },
+              {
+                "value": "1.8",
+                "label": "1.8x"
+              },
+              {
+                "value": "2.0",
+                "label": "2.0x"
+              },
+              {
+                "value": "2.5",
+                "label": "2.5x"
+              }
+            ],
+            "children": []
+          },
+          {
+            "key": "AutoDpiScale",
+            "title": "Auto DPI scaling",
+            "description": "Automatically scales the island to match your monitor's DPI. Recommended for 4K screens.",
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "key": "Behavior",
+        "title": "Behavior & Visibility",
+        "description": null,
+        "type": "object",
+        "default": {
+          "AlwaysOnTop": true,
+          "ExpandOnHover": true,
+          "AutoHideIdleSeconds": "0",
+          "AutoHideFullscreen": true,
+          "UnhideOnHover": true
+        },
+        "options": [],
+        "children": [
+          {
+            "key": "AlwaysOnTop",
+            "title": "Always on top",
+            "description": "Keeps the island above all other windows. Turn this off if it blocks other apps.",
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "ExpandOnHover",
+            "title": "Expand on hover",
+            "description": "Expand the island automatically when hovered. If disabled, click to expand.",
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "AutoHideIdleSeconds",
+            "title": "Auto-hide island (all states)",
+            "description": "Hide the island (including idle, media, and other states) after this many seconds of inactivity. 0 to disable.",
+            "type": "string",
+            "default": "0",
+            "options": [
+              {
+                "value": "-1",
+                "label": "Hide instantly"
+              },
+              {
+                "value": "0",
+                "label": "Never hide (default)"
+              },
+              {
+                "value": "5",
+                "label": "Hide after 5 seconds"
+              },
+              {
+                "value": "10",
+                "label": "Hide after 10 seconds"
+              },
+              {
+                "value": "30",
+                "label": "Hide after 30 seconds"
+              },
+              {
+                "value": "60",
+                "label": "Hide after 60 seconds"
+              }
+            ],
+            "children": []
+          },
+          {
+            "key": "AutoHideFullscreen",
+            "title": "Hide on full screen",
+            "description": "Automatically hide the island when playing a video or app in full screen mode.",
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "UnhideOnHover",
+            "title": "Unhide on hover",
+            "description": "Allow the hidden island to reappear when you hover your mouse over it.",
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "key": "Animations",
+        "title": "Animations & Performance",
+        "description": null,
+        "type": "object",
+        "default": {
+          "TargetFPS": "auto",
+          "AnimationStyle": "default",
+          "AnimationSpeed": "normal",
+          "ExpandedMediaTransitions": false,
+          "PillCoverSpin": false
+        },
+        "options": [],
+        "children": [
+          {
+            "key": "TargetFPS",
+            "title": "Refresh rate / FPS",
+            "description": "Set the animation frame rate. Choose Auto to dynamically match your active monitor's refresh rate (up to 360Hz/500Hz), or select a fixed FPS.",
+            "type": "string",
+            "default": "auto",
+            "options": [
+              {
+                "value": "auto",
+                "label": "Auto (Match Monitor Refresh Rate)"
+              },
+              {
+                "value": "60",
+                "label": "60 FPS (Eco / Standard)"
+              },
+              {
+                "value": "90",
+                "label": "90 FPS"
+              },
+              {
+                "value": "120",
+                "label": "120 FPS"
+              },
+              {
+                "value": "144",
+                "label": "144 FPS"
+              },
+              {
+                "value": "165",
+                "label": "165 FPS"
+              },
+              {
+                "value": "240",
+                "label": "240 FPS"
+              },
+              {
+                "value": "360",
+                "label": "360 FPS (Ultra Smooth)"
+              },
+              {
+                "value": "500",
+                "label": "500 FPS (Maximum / Uncapped)"
+              }
+            ],
+            "children": []
+          },
+          {
+            "key": "AnimationStyle",
+            "title": "Animation bounciness / style",
+            "description": "Control the spring physics and feel of the animation.",
+            "type": "string",
+            "default": "default",
+            "options": [
+              {
+                "value": "smooth",
+                "label": "Smooth (No bounciness / Critically damped)"
+              },
+              {
+                "value": "default",
+                "label": "Default (Balanced Apple-like spring)"
+              },
+              {
+                "value": "bouncy",
+                "label": "Bouncy (Dynamic elastic spring)"
+              },
+              {
+                "value": "snappy",
+                "label": "Snappy (High stiffness, quick settle)"
+              }
+            ],
+            "children": []
+          },
+          {
+            "key": "AnimationSpeed",
+            "title": "Animation speed",
+            "description": "How fast the island expands and collapses.",
+            "type": "string",
+            "default": "normal",
+            "options": [
+              {
+                "value": "very-slow",
+                "label": "Very Slow (0.5x)"
+              },
+              {
+                "value": "slow",
+                "label": "Slow (0.75x)"
+              },
+              {
+                "value": "normal",
+                "label": "Normal (1.0x)"
+              },
+              {
+                "value": "fast",
+                "label": "Fast (1.35x)"
+              },
+              {
+                "value": "very-fast",
+                "label": "Very Fast (1.65x)"
+              },
+              {
+                "value": "ultra-fast",
+                "label": "Ultra Fast (2.0x)"
+              }
+            ],
+            "children": []
+          },
+          {
+            "key": "ExpandedMediaTransitions",
+            "title": "Expanded player transitions",
+            "description": "Animate the hover player when the song changes or you press a control - title, artist and album text, the cover flip, and the previous / next / play-pause buttons. Turn off to make them change instantly.",
+            "type": "bool",
+            "default": false,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "PillCoverSpin",
+            "title": "Pill cover spin",
+            "description": "Spin the album cover in the collapsed pill when the song changes. Turn off to swap the cover instantly.",
+            "type": "bool",
+            "default": false,
+            "options": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "key": "Themes",
+        "title": "Colors & Theming",
+        "description": null,
+        "type": "object",
+        "default": {
+          "ThemePreset": "obsidian",
+          "PillOpacity": 96,
+          "TintIntensity": 72,
+          "BackdropMaterial": "none",
+          "BackdropFillOpacity": 45,
+          "BackdropTint": 55,
+          "MaterialDepth": true,
+          "DropShadow": true,
+          "AccentBloom": 100,
+          "TextScale": 100,
+          "AccentColorMode": "auto",
+          "CustomAccentHex": "#4cc9f0",
+          "CalendarAccent": "red",
+          "ClockAccentGlow": true,
+          "FontFamily": "",
+          "ContourBorderMode": "default",
+          "ContourBorderHex": "#1E1E22",
+          "PillBgColor": "#08080A",
+          "TextPrimaryColor": "#FFFFFF",
+          "TextSecondaryColor": "#9B9BA5"
+        },
+        "options": [],
+        "children": [
+          {
+            "key": "ThemePreset",
+            "title": "Theme preset",
+            "description": "Select a curated color theme, or choose Custom to use your own hex colors below.",
+            "type": "string",
+            "default": "obsidian",
+            "options": [
+              {
+                "value": "obsidian",
+                "label": "Obsidian - true black (Default)"
+              },
+              {
+                "value": "graphite",
+                "label": "Graphite - neutral Windows 11 dark"
+              },
+              {
+                "value": "slate",
+                "label": "Slate - cool blue-grey"
+              },
+              {
+                "value": "nord",
+                "label": "Nord - the Nord palette"
+              },
+              {
+                "value": "evergreen",
+                "label": "Evergreen - deep green"
+              },
+              {
+                "value": "espresso",
+                "label": "Espresso - warm brown"
+              },
+              {
+                "value": "plum",
+                "label": "Plum - muted mauve"
+              },
+              {
+                "value": "porcelain",
+                "label": "Porcelain - light theme"
+              },
+              {
+                "value": "custom",
+                "label": "Custom Colors (Use Hex Below)"
+              }
+            ],
+            "children": []
+          },
+          {
+            "key": "PillOpacity",
+            "title": "Pill transparency",
+            "description": "35 to 100. Lower values make the island more see-through.",
+            "type": "int",
+            "default": 96,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "TintIntensity",
+            "title": "Background tint intensity",
+            "description": "0 to 100. Controls how dark the background tint behind the island is.",
+            "type": "int",
+            "default": 72,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "BackdropMaterial",
+            "title": "Backdrop material (real Windows blur)",
+            "description": "Paints genuine Windows blur or acrylic behind the island so your desktop and windows show through it, using the same effect the system uses for its own surfaces. Acrylic adds Windows' frosted grain and a tint of your background colour (see Acrylic tint strength). Requires Windows 10 1803 or newer, and Windows' Transparency effects must be turned ON (Settings > Personalization > Colors > Transparency effects, or on Windows 11 also Settings > Accessibility > Visual effects). If it is off, or Battery saver is on, you will only see a flat tint with no blur. When this is on, use Backdrop fill opacity below to control how much of the blur comes through.",
+            "type": "string",
+            "default": "none",
+            "options": [
+              {
+                "value": "none",
+                "label": "Off (solid background)"
+              },
+              {
+                "value": "blur",
+                "label": "Blur"
+              },
+              {
+                "value": "acrylic",
+                "label": "Acrylic (frosted)"
+              }
+            ],
+            "children": []
+          },
+          {
+            "key": "BackdropFillOpacity",
+            "title": "Backdrop fill opacity",
+            "description": "0 to 100. Only used when a Backdrop material is enabled. How opaque the island's own background stays on top of the blur - lower values let more of the blurred desktop through. Has no effect when the backdrop is Off.",
+            "type": "int",
+            "default": 45,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "BackdropTint",
+            "title": "Acrylic tint strength",
+            "description": "0 to 100. How strongly your background colour tints the backdrop. Acrylic uses the full strength; Blur uses a lighter wash of the same colour so the desktop stays readable.",
+            "type": "int",
+            "default": 55,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "MaterialDepth",
+            "title": "Depth shading",
+            "description": "Adds soft downward shading and the accent wash so the island has depth instead of looking like one flat fill. No edge highlights or rim lighting are involved. Turn off for a completely flat look.",
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "DropShadow",
+            "title": "Soft drop shadow",
+            "description": "Casts a soft shadow beneath the island to lift it off the desktop.",
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "AccentBloom",
+            "title": "Accent bloom intensity",
+            "description": "0 to 200. Strength of the soft accent-coloured wash bleeding in from the top of the island. Driven by album art when the accent mode is Auto. Set to 0 to remove it.",
+            "type": "int",
+            "default": 100,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "TextScale",
+            "title": "Text size",
+            "description": "70 to 160. Scales all island text independently of the overall Size scale, so you can keep the island compact while making the clock and labels easier to read.",
+            "type": "int",
+            "default": 100,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "AccentColorMode",
+            "title": "Accent color mode",
+            "description": "How the glowing accent color is chosen. Auto extracts it from album art.",
+            "type": "string",
+            "default": "auto",
+            "options": [
+              {
+                "value": "auto",
+                "label": "Auto, from album art"
+              },
+              {
+                "value": "system",
+                "label": "System (Device Accent)"
+              },
+              {
+                "value": "custom",
+                "label": "Custom hex"
+              }
+            ],
+            "children": []
+          },
+          {
+            "key": "CustomAccentHex",
+            "title": "Custom accent hex",
+            "description": "The hex color to use when the accent mode is set to Custom.",
+            "type": "string",
+            "default": "#4cc9f0",
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "CalendarAccent",
+            "title": "Calendar accent color",
+            "description": "Accent color for the calendar's month name and today's marker. Default uses the island's accent color mode; System always uses the Windows accent.",
+            "type": "string",
+            "default": "red",
+            "options": [
+              {
+                "value": "red",
+                "label": "Default (Island accent)"
+              },
+              {
+                "value": "system",
+                "label": "System (Device Accent)"
+              }
+            ],
+            "children": []
+          },
+          {
+            "key": "ClockAccentGlow",
+            "title": "Show clock background circle/glow",
+            "description": "Display the soft accent circle/glow behind the time in the expanded clock view. Turn off for a clean, minimal clock without background glow.",
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "FontFamily",
+            "title": "Font family",
+            "description": "Custom font family for island text (e.g. Segoe UI, Arial, Aptos, Consolas). Leave empty for system default.",
+            "type": "string",
+            "default": "",
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "ContourBorderMode",
+            "title": "Contour border",
+            "description": "Choose the island's border style. Default uses the theme's matching border, Auto extracts the border color from album art, and Borderless removes all outer border outlines.",
+            "type": "string",
+            "default": "default",
+            "options": [
+              {
+                "value": "default",
+                "label": "Default"
+              },
+              {
+                "value": "auto",
+                "label": "Auto (From album art)"
+              },
+              {
+                "value": "borderless",
+                "label": "Borderless"
+              }
+            ],
+            "children": []
+          },
+          {
+            "key": "ContourBorderHex",
+            "title": "Contour border hex color",
+            "description": "Hex color for the island contour stroke. Changing it from the default overrides the selected Theme preset; restore the default to go back to the preset.",
+            "type": "string",
+            "default": "#1E1E22",
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "PillBgColor",
+            "title": "Pill background color",
+            "description": "Hex color for the island background. Accepts 3, 4, 6 or 8 hex digits, so use the 8-digit RRGGBBAA form for a translucent background (for example 0D0D0FB0) while keeping the text and icons opaque. Changing it from the default overrides the selected Theme preset; restore the default to go back to the preset.",
+            "type": "string",
+            "default": "#08080A",
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "TextPrimaryColor",
+            "title": "Primary text color",
+            "description": "Accessible hex color for titles and main text. Changing it from the default overrides the selected Theme preset; restore the default to go back to the preset.",
+            "type": "string",
+            "default": "#FFFFFF",
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "TextSecondaryColor",
+            "title": "Secondary text color",
+            "description": "Accessible hex color for artist names and muted labels. Changing it from the default overrides the selected Theme preset; restore the default to go back to the preset.",
+            "type": "string",
+            "default": "#9B9BA5",
+            "options": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "key": "Indicators",
+        "title": "Privacy Indicators",
+        "description": null,
+        "type": "object",
+        "default": {
+          "PrivacyDots": true,
+          "PrivacyDotsMic": true,
+          "PrivacyDotsMicHex": "#FF9500",
+          "PrivacyDotsCam": true,
+          "PrivacyDotsCamHex": "#34C759"
+        },
+        "options": [],
+        "children": [
+          {
+            "key": "PrivacyDots",
+            "title": "Show privacy indicators (Mic & Camera)",
+            "description": "Master toggle to display the iOS-style privacy dots when microphone or camera is in use.",
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "PrivacyDotsMic",
+            "title": "Show microphone indicator (Orange dot)",
+            "description": "Show the orange dot when microphone is in use. Turn off if background apps (like Discord/OBS) keep it permanently active.",
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "PrivacyDotsMicHex",
+            "title": "Microphone dot color",
+            "description": "Custom hex color for microphone privacy indicator.",
+            "type": "string",
+            "default": "#FF9500",
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "PrivacyDotsCam",
+            "title": "Show camera indicator (Green dot)",
+            "description": "Show the green dot when webcam is in use.",
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "PrivacyDotsCamHex",
+            "title": "Camera dot color",
+            "description": "Custom hex color for camera privacy indicator.",
+            "type": "string",
+            "default": "#34C759",
+            "options": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "key": "Modules",
+        "title": "Modules & Features",
+        "description": null,
+        "type": "object",
+        "default": {
+          "Media": true,
+          "MediaAutoExpand": false,
+          "MediaPillClock": false,
+          "Volume": true,
+          "Brightness": true,
+          "CapsLock": true,
+          "Battery": true,
+          "BluetoothIndicator": true,
+          "BluetoothShowBattery": true,
+          "Progress": true,
+          "TimerModule": true,
+          "Clipboard": true,
+          "StatusCountdownProgress": false,
+          "DoNotDisturbIndicator": true,
+          "NotificationRespectDnD": true,
+          "HardwareMonitorModule": true,
+          "GameOverlay": false,
+          "ShowMetricText": false,
+          "Weather": true,
+          "WeatherCity": "",
+          "WeatherFahrenheit": false,
+          "MediaTabLyrics": false,
+          "Lyrics": false,
+          "LyricsVisualizer": true,
+          "KaraokeLyrics": true,
+          "KaraokeLetterGlow": true,
+          "LyricsOffsetMs": 0,
+          "LyricsOffsetBluetoothMs": 0,
+          "LyricsNeighborLinesVisible": false,
+          "LyricsCache": true,
+          "LyricsCacheMaxMB": "25",
+          "Language": "auto",
+          "ClockFormat": "system",
+          "ShowSeconds": false,
+          "DateFormat": "",
+          "DateFirst": false,
+          "FirstDayOfWeek": "auto",
+          "QuickLookup": false,
+          "FileTrayModule": false,
+          "FileTrayMaxItems": 10,
+          "FileTrayPersist": true,
+          "MediaExpandBlocklist": "",
+          "GameOverlayShowFps": true,
+          "GameOverlayShowCpu": true,
+          "GameOverlayShowGpu": true,
+          "GameOverlayShowRam": true,
+          "GameOverlayShowDisk": true,
+          "GameOverlayCompact": false
+        },
+        "options": [],
+        "children": [
+          {
+            "key": "Media",
+            "title": "Media module",
+            "description": "Shows album art, song info, and playback controls when music is playing.",
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "MediaAutoExpand",
+            "title": "Auto-expand on track change",
+            "description": "Automatically expand the island when a new song or video starts playing. If disabled, album art updates smoothly in the collapsed pill without unprompted expansion.",
+            "type": "bool",
+            "default": false,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "MediaPillClock",
+            "title": "Show clock in the collapsed media pill",
+            "description": "While media is playing, the collapsed pill also shows the current time on the left, separated from the album cover by a thin divider. Hovering still opens the normal player. Uses the same 12h/24h and seconds options as the clock below. Off by default.",
+            "type": "bool",
+            "default": false,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "Volume",
+            "title": "Volume slider flyout",
+            "description": "Shows a volume slider banner on the island when adjusting system volume. Disable if you prefer the default Windows volume flyout.",
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "Brightness",
+            "title": "Brightness slider flyout",
+            "description": "Shows a brightness slider banner on the island when you change the screen brightness. Works with a laptop's built-in display. Disable if you prefer the default Windows brightness flyout.",
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "CapsLock",
+            "title": "Caps Lock module",
+            "description": "Shows an indicator when Caps Lock or Num Lock state changes.",
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "Battery",
+            "title": "Battery module",
+            "description": "Shows an alert when your laptop battery is running low.",
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "BluetoothIndicator",
+            "title": "Bluetooth connect/disconnect indicator",
+            "description": "Shows a card with the device name, category icon, and battery level (if available) when a Bluetooth device connects or disconnects.",
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "BluetoothShowBattery",
+            "title": "Show Bluetooth battery level",
+            "description": "Reads battery level over BLE GATT when the device supports it. Not all classic Bluetooth devices report battery this way — when unavailable, only a Connected/Disconnected label is shown.",
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "Progress",
+            "title": "Progress module",
+            "description": "Shows a progress ring around the island for downloads or file copies.",
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "TimerModule",
+            "title": "Focus Timer module",
+            "description": "Enables a Pomodoro-style focus/break timer, startable from the island's right-click menu.",
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "Clipboard",
+            "title": "Clipboard module",
+            "description": "Shows a quick preview of the text or images you just copied.",
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "StatusCountdownProgress",
+            "title": "Status countdown progress bar",
+            "description": "Shows a subtle countdown progress bar at the bottom of temporary status alert cards (such as Clipboard, Notifications, and Device alerts). Disabled by default.",
+            "type": "bool",
+            "default": false,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "DoNotDisturbIndicator",
+            "title": "Do Not Disturb status alert",
+            "description": "Shows a status alert card when Do Not Disturb is toggled in the Windows notification panel.",
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "NotificationRespectDnD",
+            "title": "Notifications respect Do Not Disturb",
+            "description": "Suppresses Dynamic Island notification alerts when Windows Do Not Disturb is active.",
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "HardwareMonitorModule",
+            "title": "Include Hardware Monitor in scroll loop",
+            "description": "Add CPU, GPU, RAM, FPS and Network stats card to mouse-wheel scroll loop.",
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "GameOverlay",
+            "title": "Enable game overlay mode",
+            "description": "Replaces the clock with live stats like FPS, CPU, and RAM usage.",
+            "type": "bool",
+            "default": false,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "ShowMetricText",
+            "title": "Show labels in metric chips",
+            "description": "Adds text labels (like \"CPU\") inside the game overlay bars.",
+            "type": "bool",
+            "default": false,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "Weather",
+            "title": "Weather module",
+            "description": "Shows the weather on the right side of the pill. Turn off to only show the clock.",
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "WeatherCity",
+            "title": "Weather City (Optional)",
+            "description": "Enter your city (e.g. London). Leave blank to use auto IP geolocation.",
+            "type": "string",
+            "default": "",
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "WeatherFahrenheit",
+            "title": "Use Fahrenheit",
+            "description": "Display weather temperature and wind speed in imperial units.",
+            "type": "bool",
+            "default": false,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "MediaTabLyrics",
+            "title": "Lyrics in the media tab",
+            "description": "Adds a lyrics button to the media player controls to toggle an immersive lyrics view over the media tab. Can also be toggled from the right-click menu.",
+            "type": "bool",
+            "default": false,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "Lyrics",
+            "title": "Lyrics module",
+            "description": "Shows synced lyrics for the current track (fetched from LRCLIB, a free open-source lyrics database) while the island is expanded. Scroll to the Lyrics tab to view them.",
+            "type": "bool",
+            "default": false,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "LyricsVisualizer",
+            "title": "Show visualizer in Lyrics tab",
+            "description": "Shows a small live audio waveform next to the Lyrics title while a track is playing.",
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "KaraokeLyrics",
+            "title": "Karaoke-style glow",
+            "description": "Lights up the active lyric line progressively, left to right, in sync with the song.",
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "KaraokeLetterGlow",
+            "title": "Karaoke letter glow",
+            "description": "As the karaoke light sweeps across the line, letters near the wipe boundary softly glow, then fade out behind it.",
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "LyricsOffsetMs",
+            "title": "Lyrics sync offset - speakers / wired (ms)",
+            "description": "Fine-tunes lyric timing in milliseconds (-3000 to 3000, 1 ms steps). Positive = lyrics appear EARLIER, negative = LATER. Raise it if lyrics feel late, lower it if they feel early. Applies to every lyric view (Lyrics tab, collapsed pill, media-tab panel and the karaoke wipe). This value is used whenever the default audio output is NOT a Bluetooth device. You can also nudge it from the right-click menu under Lyrics sync.",
+            "type": "int",
+            "default": 0,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "LyricsOffsetBluetoothMs",
+            "title": "Lyrics sync offset - Bluetooth output (ms)",
+            "description": "Same as above (-3000 to 3000 ms, positive = EARLIER, negative = LATER), but used automatically while the default audio output is a Bluetooth device. Bluetooth adds latency, so lyrics usually need to be shifted LATER (a negative value) here. The island switches between the two values by itself when the output changes.",
+            "type": "int",
+            "default": 0,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "LyricsNeighborLinesVisible",
+            "title": "Show neighboring lyric lines clearly",
+            "description": "By default the lines above and below the active line are only a faint ghost. Turn this on to make them clearly readable.",
+            "type": "bool",
+            "default": false,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "LyricsCache",
+            "title": "Lyrics cache (disk)",
+            "description": "Instant lyrics, less load on LRCLIB, tiny disk use, clearable anytime. Stored in the mod's storage folder. Turn off to stop all lyrics disk reads and writes.",
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "LyricsCacheMaxMB",
+            "title": "Lyrics cache size limit",
+            "description": "Least recently used files are deleted once the cache grows past this. Off disables the disk cache.",
+            "type": "string",
+            "default": "25",
+            "options": [
+              {
+                "value": "0",
+                "label": "Off"
+              },
+              {
+                "value": "10",
+                "label": "10 MB"
+              },
+              {
+                "value": "25",
+                "label": "25 MB (default)"
+              },
+              {
+                "value": "100",
+                "label": "100 MB"
+              }
+            ],
+            "children": []
+          },
+          {
+            "key": "Language",
+            "title": "Language",
+            "description": "Language for the island's own text labels. Auto follows your Windows display language.",
+            "type": "string",
+            "default": "auto",
+            "options": [
+              {
+                "value": "auto",
+                "label": "Auto (Follow Windows)"
+              },
+              {
+                "value": "en",
+                "label": "English"
+              },
+              {
+                "value": "fr",
+                "label": "Français (French)"
+              },
+              {
+                "value": "es",
+                "label": "Español (Spanish)"
+              },
+              {
+                "value": "de",
+                "label": "Deutsch (German)"
+              },
+              {
+                "value": "pt",
+                "label": "Português (Portuguese)"
+              },
+              {
+                "value": "it",
+                "label": "Italiano (Italian)"
+              },
+              {
+                "value": "ru",
+                "label": "Русский (Russian)"
+              },
+              {
+                "value": "tr",
+                "label": "Türkçe (Turkish)"
+              },
+              {
+                "value": "hi",
+                "label": "हिन्दी (Hindi)"
+              },
+              {
+                "value": "zh",
+                "label": "简体中文 (Simplified Chinese)"
+              },
+              {
+                "value": "ja",
+                "label": "日本語 (Japanese)"
+              },
+              {
+                "value": "ko",
+                "label": "한국어 (Korean)"
+              }
+            ],
+            "children": []
+          },
+          {
+            "key": "ClockFormat",
+            "title": "Clock format",
+            "description": "Choose 12-hour or 24-hour time, or follow your Windows locale setting.",
+            "type": "string",
+            "default": "system",
+            "options": [
+              {
+                "value": "system",
+                "label": "Follow Windows locale"
+              },
+              {
+                "value": "12h",
+                "label": "12-hour (3:07 PM)"
+              },
+              {
+                "value": "24h",
+                "label": "24-hour (15:07)"
+              }
+            ],
+            "children": []
+          },
+          {
+            "key": "ShowSeconds",
+            "title": "Show seconds on the clock",
+            "description": "Include seconds in the expanded clock. Costs a little more CPU because the clock then redraws every second.",
+            "type": "bool",
+            "default": false,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "DateFormat",
+            "title": "Custom date format",
+            "description": "Custom date pattern for the idle dashboard. Leave empty to follow your Windows locale. Supports yyyy (year), MM / M (month), dd / d (day), MMM (short month name), MMMM (full month name), ddd / dddd (weekday). Any other characters are printed as-is, so CJK formats like yyyy年MM月dd日 work.",
+            "type": "string",
+            "default": "",
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "DateFirst",
+            "title": "Show date above the time",
+            "description": "Swap the idle dashboard so the date is the headline and the time sits beneath it.",
+            "type": "bool",
+            "default": false,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "FirstDayOfWeek",
+            "title": "First day of the week",
+            "description": "Which weekday the calendar grid starts on. Auto follows your Windows regional format.",
+            "type": "string",
+            "default": "auto",
+            "options": [
+              {
+                "value": "auto",
+                "label": "Auto (Follow Windows)"
+              },
+              {
+                "value": "monday",
+                "label": "Monday"
+              },
+              {
+                "value": "sunday",
+                "label": "Sunday"
+              }
+            ],
+            "children": []
+          },
+          {
+            "key": "QuickLookup",
+            "title": "Quick Lookup (hotkey)",
+            "description": "Press the Quick Lookup hotkey (Shortcuts tab) to open a search box on the island. Type a word or short phrase and press Enter, or pick your clipboard text or a recent lookup. Nothing is sent anywhere until you submit a search; searches go to en.wiktionary.org and en.wikipedia.org (and api.dictionaryapi.dev as a backup dictionary). Recent lookups are kept in memory only and cleared when the mod restarts.",
+            "type": "bool",
+            "default": false,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "FileTrayModule",
+            "title": "File Tray (drag & drop shelf)",
+            "description": "Adds a File Tray card to the scroll loop. Drag files onto the island to park them there, then click to open one, or use the right-click menu to clear the shelf. Files are only referenced, never copied or moved.",
+            "type": "bool",
+            "default": false,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "FileTrayMaxItems",
+            "title": "File Tray capacity",
+            "description": "1 to 25. How many files the shelf keeps before the oldest one drops off.",
+            "type": "int",
+            "default": 10,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "FileTrayPersist",
+            "title": "File Tray remembers items (disk)",
+            "description": "Keeps the tray's contents across restarts, in the mod's storage folder. Only file paths and pasted text snippets are stored, never copies of your files. Turn off to stop all disk reads and writes and delete the saved list.",
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "MediaExpandBlocklist",
+            "title": "Never auto-expand for these apps",
+            "description": "Comma-separated list of app or site names that should never make the island expand on a track change, while still updating quietly in the collapsed pill. Matched loosely against the media source and title, for example: chrome, tiktok, youtube.",
+            "type": "string",
+            "default": "",
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "GameOverlayShowFps",
+            "title": "Game overlay - show FPS",
+            "description": "Include the frame rate in the game overlay strip.",
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "GameOverlayShowCpu",
+            "title": "Game overlay - show CPU",
+            "description": "Include CPU utilization in the game overlay strip.",
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "GameOverlayShowGpu",
+            "title": "Game overlay - show GPU",
+            "description": "Include GPU utilization in the game overlay strip.",
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "GameOverlayShowRam",
+            "title": "Game overlay - show RAM",
+            "description": "Include memory usage in the game overlay strip.",
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "GameOverlayShowDisk",
+            "title": "Game overlay - show disk",
+            "description": "Include disk usage in the game overlay strip.",
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "GameOverlayCompact",
+            "title": "Game overlay - compact size",
+            "description": "Shrink the game overlay to a narrow strip that fits neatly inside the taskbar area.",
+            "type": "bool",
+            "default": false,
+            "options": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "key": "Shortcuts",
+        "title": "Shortcuts & Hotkeys",
+        "description": null,
+        "type": "object",
+        "default": {
+          "HideShowHotkeyEnabled": true,
+          "HideShowModifiers": "ctrl_alt",
+          "HideShowKey": "D",
+          "LookupModifiers": "ctrl_alt",
+          "LookupKey": "Space"
+        },
+        "options": [],
+        "children": [
+          {
+            "key": "HideShowHotkeyEnabled",
+            "title": "Enable hide/show hotkey",
+            "description": "Toggle the island's visibility instantly with a keyboard shortcut. The hotkey is the only way to bring a hidden island back, so leave this on unless you're comfortable re-enabling it from Windhawk settings.",
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "HideShowModifiers",
+            "title": "Hotkey modifiers",
+            "description": "Modifier keys combined with the letter/number key below.",
+            "type": "string",
+            "default": "ctrl_alt",
+            "options": [
+              {
+                "value": "ctrl_alt",
+                "label": "Ctrl + Alt"
+              },
+              {
+                "value": "ctrl_shift",
+                "label": "Ctrl + Shift"
+              },
+              {
+                "value": "alt_shift",
+                "label": "Alt + Shift"
+              },
+              {
+                "value": "win_alt",
+                "label": "Win + Alt"
+              },
+              {
+                "value": "ctrl_alt_shift",
+                "label": "Ctrl + Alt + Shift"
+              }
+            ],
+            "children": []
+          },
+          {
+            "key": "HideShowKey",
+            "title": "Hotkey letter/number key",
+            "description": "A single A-Z or 0-9 key combined with the modifiers above. Falls back to \"D\" if left blank or invalid.",
+            "type": "string",
+            "default": "D",
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "LookupModifiers",
+            "title": "Quick Lookup hotkey modifiers",
+            "description": "Modifier keys combined with the Quick Lookup key below.",
+            "type": "string",
+            "default": "ctrl_alt",
+            "options": [
+              {
+                "value": "ctrl_alt",
+                "label": "Ctrl + Alt"
+              },
+              {
+                "value": "ctrl_shift",
+                "label": "Ctrl + Shift"
+              },
+              {
+                "value": "alt_shift",
+                "label": "Alt + Shift"
+              },
+              {
+                "value": "win_alt",
+                "label": "Win + Alt"
+              },
+              {
+                "value": "ctrl_alt_shift",
+                "label": "Ctrl + Alt + Shift"
+              }
+            ],
+            "children": []
+          },
+          {
+            "key": "LookupKey",
+            "title": "Quick Lookup hotkey key",
+            "description": "Type Space, or a single A-Z or 0-9 key. Falls back to Space if left blank or invalid.",
+            "type": "string",
+            "default": "Space",
+            "options": [],
+            "children": []
+          }
+        ]
+      }
+    ],
+    "architecture": [],
+    "compilerOptions": "-lole32 -loleaut32 -lshcore -ld2d1 -ldwrite -ldwmapi -lgdi32 -luser32 -lshell32 -lruntimeobject -lwindowscodecs -lsetupapi -lwinhttp -lpdh -lwinmm"
+  },
+  {
+    "id": "dynamic-taskbar-transparency",
+    "name": "Dynamic Taskbar Transparency",
+    "description": "Dynamically changes the Windows 11 taskbar XAML background transparency for desktop, Start, search, tray flyouts, task view, and maximized windows.",
+    "version": "0.3.9",
+    "author": "11581",
+    "license": "GPL-3.0",
+    "include": [
+      "explorer.exe"
+    ],
+    "exclude": [],
+    "settings": [
+      {
+        "key": "desktop",
+        "title": "Desktop / no maximized window",
+        "description": null,
+        "type": "object",
+        "default": {
+          "style": "clear"
+        },
+        "options": [],
+        "children": [
+          {
+            "key": "style",
+            "title": "Style",
+            "description": null,
+            "type": "string",
+            "default": "clear",
+            "options": [
+              {
+                "value": "captured",
+                "label": "Existing style / other mods"
+              },
+              {
+                "value": "native",
+                "label": "Windows native/default"
+              },
+              {
+                "value": "clear",
+                "label": "Clear"
+              },
+              {
+                "value": "blur",
+                "label": "Blur"
+              },
+              {
+                "value": "acrylic",
+                "label": "Acrylic"
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "key": "fallback",
+        "title": "Fallback appearance",
+        "description": null,
+        "type": "object",
+        "default": {
+          "style": "captured"
+        },
+        "options": [],
+        "children": [
+          {
+            "key": "style",
+            "title": "Style",
+            "description": "Used by states whose style is set to Fallback.",
+            "type": "string",
+            "default": "captured",
+            "options": [
+              {
+                "value": "captured",
+                "label": "Existing style / other mods"
+              },
+              {
+                "value": "native",
+                "label": "Windows native/default"
+              },
+              {
+                "value": "clear",
+                "label": "Clear"
+              },
+              {
+                "value": "blur",
+                "label": "Blur"
+              },
+              {
+                "value": "acrylic",
+                "label": "Acrylic"
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "key": "maximized",
+        "title": "Maximized window",
+        "description": null,
+        "type": "object",
+        "default": {
+          "enabled": true,
+          "style": "fallback"
+        },
+        "options": [],
+        "children": [
+          {
+            "key": "enabled",
+            "title": "Enabled",
+            "description": null,
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "style",
+            "title": "Style",
+            "description": null,
+            "type": "string",
+            "default": "fallback",
+            "options": [
+              {
+                "value": "fallback",
+                "label": "Fallback"
+              },
+              {
+                "value": "captured",
+                "label": "Existing style / other mods"
+              },
+              {
+                "value": "native",
+                "label": "Windows native/default"
+              },
+              {
+                "value": "clear",
+                "label": "Clear"
+              },
+              {
+                "value": "blur",
+                "label": "Blur"
+              },
+              {
+                "value": "acrylic",
+                "label": "Acrylic"
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "key": "startOpened",
+        "title": "Start opened",
+        "description": null,
+        "type": "object",
+        "default": {
+          "enabled": true,
+          "style": "fallback"
+        },
+        "options": [],
+        "children": [
+          {
+            "key": "enabled",
+            "title": "Enabled",
+            "description": null,
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "style",
+            "title": "Style",
+            "description": null,
+            "type": "string",
+            "default": "fallback",
+            "options": [
+              {
+                "value": "fallback",
+                "label": "Fallback"
+              },
+              {
+                "value": "captured",
+                "label": "Existing style / other mods"
+              },
+              {
+                "value": "native",
+                "label": "Windows native/default"
+              },
+              {
+                "value": "clear",
+                "label": "Clear"
+              },
+              {
+                "value": "blur",
+                "label": "Blur"
+              },
+              {
+                "value": "acrylic",
+                "label": "Acrylic"
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "key": "searchOpened",
+        "title": "Search opened",
+        "description": null,
+        "type": "object",
+        "default": {
+          "enabled": true,
+          "style": "fallback"
+        },
+        "options": [],
+        "children": [
+          {
+            "key": "enabled",
+            "title": "Enabled",
+            "description": null,
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "style",
+            "title": "Style",
+            "description": null,
+            "type": "string",
+            "default": "fallback",
+            "options": [
+              {
+                "value": "fallback",
+                "label": "Fallback"
+              },
+              {
+                "value": "captured",
+                "label": "Existing style / other mods"
+              },
+              {
+                "value": "native",
+                "label": "Windows native/default"
+              },
+              {
+                "value": "clear",
+                "label": "Clear"
+              },
+              {
+                "value": "blur",
+                "label": "Blur"
+              },
+              {
+                "value": "acrylic",
+                "label": "Acrylic"
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "key": "taskViewOpened",
+        "title": "Task view opened",
+        "description": null,
+        "type": "object",
+        "default": {
+          "enabled": true,
+          "style": "fallback"
+        },
+        "options": [],
+        "children": [
+          {
+            "key": "enabled",
+            "title": "Enabled",
+            "description": null,
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "style",
+            "title": "Style",
+            "description": null,
+            "type": "string",
+            "default": "fallback",
+            "options": [
+              {
+                "value": "fallback",
+                "label": "Fallback"
+              },
+              {
+                "value": "captured",
+                "label": "Existing style / other mods"
+              },
+              {
+                "value": "native",
+                "label": "Windows native/default"
+              },
+              {
+                "value": "clear",
+                "label": "Clear"
+              },
+              {
+                "value": "blur",
+                "label": "Blur"
+              },
+              {
+                "value": "acrylic",
+                "label": "Acrylic"
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "key": "trayFlyoutOpened",
+        "title": "Notification / quick settings / tray flyouts",
+        "description": null,
+        "type": "object",
+        "default": {
+          "enabled": true,
+          "style": "fallback"
+        },
+        "options": [],
+        "children": [
+          {
+            "key": "enabled",
+            "title": "Enabled",
+            "description": null,
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "style",
+            "title": "Style",
+            "description": null,
+            "type": "string",
+            "default": "fallback",
+            "options": [
+              {
+                "value": "fallback",
+                "label": "Fallback"
+              },
+              {
+                "value": "captured",
+                "label": "Existing style / other mods"
+              },
+              {
+                "value": "native",
+                "label": "Windows native/default"
+              },
+              {
+                "value": "clear",
+                "label": "Clear"
+              },
+              {
+                "value": "blur",
+                "label": "Blur"
+              },
+              {
+                "value": "acrylic",
+                "label": "Acrylic"
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "key": "otherInteraction",
+        "title": "Other shell interaction",
+        "description": null,
+        "type": "object",
+        "default": {
+          "enabled": false,
+          "style": "fallback"
+        },
+        "options": [],
+        "children": [
+          {
+            "key": "enabled",
+            "title": "Enabled",
+            "description": null,
+            "type": "bool",
+            "default": false,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "style",
+            "title": "Style",
+            "description": "Optional catch-all for unclassified shell-host surfaces.",
+            "type": "string",
+            "default": "fallback",
+            "options": [
+              {
+                "value": "fallback",
+                "label": "Fallback"
+              },
+              {
+                "value": "captured",
+                "label": "Existing style / other mods"
+              },
+              {
+                "value": "native",
+                "label": "Windows native/default"
+              },
+              {
+                "value": "clear",
+                "label": "Clear"
+              },
+              {
+                "value": "blur",
+                "label": "Blur"
+              },
+              {
+                "value": "acrylic",
+                "label": "Acrylic"
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "key": "animation",
+        "title": "Animation",
+        "description": null,
+        "type": "object",
+        "default": {
+          "durationMs": 220
+        },
+        "options": [],
+        "children": [
+          {
+            "key": "durationMs",
+            "title": "Fade duration (ms)",
+            "description": "Set to 0 to disable fading.",
+            "type": "int",
+            "default": 220,
+            "options": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "key": "detection",
+        "title": "Detection",
+        "description": null,
+        "type": "object",
+        "default": {
+          "fullscreenAsMaximized": true
+        },
+        "options": [],
+        "children": [
+          {
+            "key": "fullscreenAsMaximized",
+            "title": "Treat fullscreen windows as maximized",
+            "description": null,
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          }
+        ]
+      }
+    ],
+    "architecture": [
+      "x86-64"
+    ],
+    "compilerOptions": "-ldwmapi -lole32 -loleaut32 -lruntimeobject"
+  },
+  {
+    "id": "taskbar-dock-animation",
+    "name": "Taskbar Dock Animation",
+    "description": "Animates taskbar icons on mouse hover like in macOS",
+    "version": "1.9.2",
+    "author": "Ph0en1x-dev",
+    "license": "",
+    "include": [
+      "explorer.exe"
+    ],
+    "exclude": [],
+    "settings": [
+      {
+        "key": "AnimationType",
+        "title": "Animation Curve",
+        "description": "Choose the feel of the scaling (0 = Cosine (Smooth), 1 = Linear, 2 = Exponential (Snappy)",
+        "type": "int",
+        "default": 0,
+        "options": [],
+        "children": []
+      },
+      {
+        "key": "MaxScale",
+        "title": "Maximum scale (%)",
+        "description": "How large an icon can grow (e.g., 160 = +60%)",
+        "type": "int",
+        "default": 130,
+        "options": [],
+        "children": []
+      },
+      {
+        "key": "EffectRadius",
+        "title": "Effect radius (px)",
+        "description": "Distance from the cursor where the animation is applied",
+        "type": "int",
+        "default": 100,
+        "options": [],
+        "children": []
+      },
+      {
+        "key": "SpacingFactor",
+        "title": "Spacing sensitivity (%)",
+        "description": "How much neighboring icons move apart during animation (default 50%)",
+        "type": "int",
+        "default": 50,
+        "options": [],
+        "children": []
+      },
+      {
+        "key": "BounceDelay",
+        "title": "Bounce start delay (ms)",
+        "description": "How long to wait after the cursor stops before starting the idle \"breathing\" animation (default 100ms)",
+        "type": "int",
+        "default": 500,
+        "options": [],
+        "children": []
+      },
+      {
+        "key": "FocusDuration",
+        "title": "Focus animation duration (ms)",
+        "description": "Duration of the fade-in and fade-out animation (default 150ms)",
+        "type": "int",
+        "default": 150,
+        "options": [],
+        "children": []
+      },
+      {
+        "key": "MirrorForTopTaskbar",
+        "title": "Mirror animation for top taskbar",
+        "description": "Enable this if your taskbar is at the top of the screen to make icons animate downwards.",
+        "type": "bool",
+        "default": false,
+        "options": [],
+        "children": []
+      },
+      {
+        "key": "DisableVerticalBounce",
+        "title": "Disable vertical \"bounce\" animation",
+        "description": "Disables the up/down \"breathing\" animation. Useful for vertical taskbars.",
+        "type": "bool",
+        "default": false,
+        "options": [],
+        "children": []
+      },
+      {
+        "key": "TaskbarLabelsMode",
+        "title": "Taskbar Labels Compatibility",
+        "description": "Enable this if your taskbar shows window titles (rectangular icons) to fix animation centering.",
+        "type": "bool",
+        "default": false,
+        "options": [],
+        "children": []
+      },
+      {
+        "key": "ExcludeSystemButtonsMode",
+        "title": "Exclude system buttons",
+        "description": "0=Animate all, 1=Exclude Start, 2=Exclude Start/Search/TaskView/Widgets, 3=Animate apps only",
+        "type": "int",
+        "default": 0,
+        "options": [],
+        "children": []
+      },
+      {
+        "key": "LerpSpeed",
+        "title": "Smoothing (Lerp speed)",
+        "description": "Higher = snappier, lower = smoother. 0 = disabled (direct)",
+        "type": "int",
+        "default": 60,
+        "options": [],
+        "children": []
+      },
+      {
+        "key": "DisableBounce",
+        "title": "Disable bounce effect",
+        "description": "Disables the idle \"breathing\" bounce entirely",
+        "type": "bool",
+        "default": false,
+        "options": [],
+        "children": []
+      }
+    ],
+    "architecture": [
+      "x86-64"
+    ],
+    "compilerOptions": "-lole32 -loleaut32 -lruntimeobject -lshcore -lwindowsapp -luser32"
+  },
+  {
+    "id": "translucent-windows",
+    "name": "Translucent Windows",
+    "description": "Enables native translucent effects in Windows 11",
+    "version": "1.8.2",
+    "author": "Undisputed00x",
+    "license": "",
+    "include": [
+      "*"
+    ],
+    "exclude": [],
+    "settings": [
+      {
+        "key": "RenderingMod",
+        "title": "\uD83D\uDD36 Theme Customization",
+        "description": null,
+        "type": "object",
+        "default": {
+          "ThemeBackground": true,
+          "SysColors": false,
+          "AccentColorControls": true
+        },
+        "options": [],
+        "children": [
+          {
+            "key": "ThemeBackground",
+            "title": "\uD83D\uDD37 Windows theme custom rendering",
+            "description": "Modifies parts of the Windows theme using the Direct2D graphics API and modifies  Windows GDI text rendering by patching the alpha channel and adjusting text colors.\n ✨It is recommended to enable this with background translucent effects.",
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "SysColors",
+            "title": "\uD83D\uDD37 New system colors",
+            "description": "Modifies additional system UI colors by calling SetSysColors API. (Requires Windows theme custom rendering)\n ⚠️For issues with excluded processes, use process rules in mod's settings. For more refer to the FAQ.",
+            "type": "bool",
+            "default": false,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "AccentColorControls",
+            "title": "\uD83D\uDD37 Windows theme accent colorizer",
+            "description": "Paint with accent color parts of windows theme. (Requires Windows theme custom rendering)",
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "key": "BackgroundEffects",
+        "title": "\uD83D\uDD36 Translucent Effects",
+        "description": null,
+        "type": "object",
+        "default": {
+          "type": "acrylicblur",
+          "AccentBlurBehind": "3A232323"
+        },
+        "options": [],
+        "children": [
+          {
+            "key": "type",
+            "title": "\uD83D\uDD37 Background effects",
+            "description": "Windows 11 version >= 22621.xxx (22H2) is required for SystemBackdrop effects.",
+            "type": "string",
+            "default": "acrylicblur",
+            "options": [
+              {
+                "value": "none",
+                "label": "Default"
+              },
+              {
+                "value": "acrylicblur",
+                "label": "Blur (AccentBlurBehind)"
+              },
+              {
+                "value": "acrylicsystem",
+                "label": "Acrylic (SystemBackdrop)"
+              },
+              {
+                "value": "mica",
+                "label": "Mica (SystemBackdrop)"
+              },
+              {
+                "value": "mica_tabbed",
+                "label": "MicaAlt (SystemBackdrop)"
+              }
+            ],
+            "children": []
+          },
+          {
+            "key": "AccentBlurBehind",
+            "title": "\uD83D\uDD37 AccentBlurBehind color blend",
+            "description": "Blending color with blur background. Color in hexadecimal ARGB format e.g. 3A232323",
+            "type": "string",
+            "default": "3A232323",
+            "options": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "key": "FlyoutsEffects",
+        "title": "\uD83D\uDD36 Flyout effects",
+        "description": "Expand the effects to Win32 flyouts (context menus, dropdown menus, tooltips)\n ✨It is recommended to enable this with both background translucent effects and Windows theme custom rendering.",
+        "type": "bool",
+        "default": true,
+        "options": [],
+        "children": []
+      },
+      {
+        "key": "RuledPrograms",
+        "title": "⏩ Process Rules",
+        "description": "Add rules to each specified process or processes from specific subdirectories\n ❗ Add process rules for the excluded process instead of using Windhawk's process exclusion when the \"New system colors\" global setting is enabled.",
+        "type": "array",
+        "default": [
+          {
+            "target": "Notepad.exe",
+            "RenderingMod": {
+              "ThemeBackground": false,
+              "AccentColorControls": false
+            },
+            "BackgroundEffects": {
+              "type": "none",
+              "AccentBlurBehind": "3A232323"
+            }
+          }
+        ],
+        "options": [],
+        "children": [
+          {
+            "key": "",
+            "title": "RuledPrograms",
+            "description": null,
+            "type": "object",
+            "default": null,
+            "options": [],
+            "children": [
+              {
+                "key": "target",
+                "title": "\uD83D\uDD36 Process",
+                "description": "Entries can be process names, paths or subdirectories for example:\n • Notepad.exe\n • C:\\Program Files\\Microsoft Office\\root\\Office16\\EXCEL.EXE\n • C:\\Users",
+                "type": "string",
+                "default": "Notepad.exe",
+                "options": [],
+                "children": []
+              },
+              {
+                "key": "RenderingMod",
+                "title": "\uD83D\uDD36 Theme Customization",
+                "description": null,
+                "type": "object",
+                "default": {
+                  "ThemeBackground": false,
+                  "AccentColorControls": false
+                },
+                "options": [],
+                "children": [
+                  {
+                    "key": "ThemeBackground",
+                    "title": "\uD83D\uDD37 Windows theme custom rendering",
+                    "description": "Modifies parts of the Windows theme using the Direct2D graphics API and modifies Windows GDI text rendering by patching the alpha channel and adjusting text colors.\n ✨It is recommended to enable this with background translucent effects.",
+                    "type": "bool",
+                    "default": false,
+                    "options": [],
+                    "children": []
+                  },
+                  {
+                    "key": "AccentColorControls",
+                    "title": "\uD83D\uDD37 Windows theme accent colorizer",
+                    "description": "Paint with accent color parts of windows theme. (Requires Windows theme custom rendering)",
+                    "type": "bool",
+                    "default": false,
+                    "options": [],
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "key": "BackgroundEffects",
+                "title": "\uD83D\uDD36 Translucent Effects",
+                "description": null,
+                "type": "object",
+                "default": {
+                  "type": "none",
+                  "AccentBlurBehind": "3A232323"
+                },
+                "options": [],
+                "children": [
+                  {
+                    "key": "type",
+                    "title": "\uD83D\uDD37 Background translucent effects",
+                    "description": "Windows 11 version >= 22621.xxx (22H2) is required for SystemBackdrop effects.",
+                    "type": "string",
+                    "default": "none",
+                    "options": [
+                      {
+                        "value": "none",
+                        "label": "Default"
+                      },
+                      {
+                        "value": "acrylicblur",
+                        "label": "Blur (AccentBlurBehind)"
+                      },
+                      {
+                        "value": "acrylicsystem",
+                        "label": "Acrylic (SystemBackdrop)"
+                      },
+                      {
+                        "value": "mica",
+                        "label": "Mica (SystemBackdrop)"
+                      },
+                      {
+                        "value": "mica_tabbed",
+                        "label": "MicaAlt (SystemBackdrop)"
+                      }
+                    ],
+                    "children": []
+                  },
+                  {
+                    "key": "AccentBlurBehind",
+                    "title": "\uD83D\uDD37 AccentBlurBehind color blend",
+                    "description": "Blending color with blur background.\n Color in hexadecimal ARGB format e.g. 3A232323",
+                    "type": "string",
+                    "default": "3A232323",
+                    "options": [],
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": [],
+    "compilerOptions": "-ldwmapi -luxtheme -lcomctl32 -lgdi32 -ld2d1 -lmsimg32 -lshcore -lversion -ffp-exception-behavior=maytrap"
+  },
+  {
+    "id": "windows-11-notification-center-styler",
+    "name": "Windows 11 Notification Center Styler",
+    "description": "Customize the Notification Center and Action Center with themes contributed by others or create your own",
+    "version": "1.8",
+    "author": "m417z",
+    "license": "",
+    "include": [
+      "ShellExperienceHost.exe",
+      "ShellHost.exe"
+    ],
+    "exclude": [],
+    "settings": [
+      {
+        "key": "theme",
+        "title": "Theme",
+        "description": "Themes are collections of styles. For details about the themes below, or for information about submitting your own theme, refer to the relevant section in the mod details.",
+        "type": "string",
+        "default": "",
+        "options": [
+          {
+            "value": "",
+            "label": "None"
+          },
+          {
+            "value": "TranslucentShell",
+            "label": "TranslucentShell"
+          },
+          {
+            "value": "Matter",
+            "label": "Matter"
+          },
+          {
+            "value": "Unified",
+            "label": "Unified"
+          },
+          {
+            "value": "10JumpLists",
+            "label": "10JumpLists"
+          },
+          {
+            "value": "WindowGlass",
+            "label": "WindowGlass"
+          },
+          {
+            "value": "WindowGlass_variant_alternative",
+            "label": "WindowGlass (Alternative)"
+          },
+          {
+            "value": "Oversimplified&Accentuated",
+            "label": "Oversimplified&Accentuated"
+          },
+          {
+            "value": "TintedGlass",
+            "label": "TintedGlass"
+          },
+          {
+            "value": "Fluid",
+            "label": "Fluid"
+          },
+          {
+            "value": "LiquidGlass",
+            "label": "LiquidGlass"
+          },
+          {
+            "value": "BetterControl11",
+            "label": "BetterControl11"
+          },
+          {
+            "value": "LayerMicaUI",
+            "label": "LayerMicaUI"
+          },
+          {
+            "value": "Borderless",
+            "label": "Borderless"
+          },
+          {
+            "value": "Densy",
+            "label": "Densy"
+          },
+          {
+            "value": "FrostyGlass",
+            "label": "FrostyGlass"
+          },
+          {
+            "value": "OS26 Tahoe Glass",
+            "label": "OS26 Tahoe Glass"
+          },
+          {
+            "value": "Command Center",
+            "label": "Command Center"
+          }
+        ],
+        "children": []
+      },
+      {
+        "key": "styleConstants",
+        "title": "Style constants",
+        "description": "Some themes support style constants for customization, such as colors. Refer to the theme page for available constants. For technical details, refer to the mod description.",
+        "type": "array",
+        "default": [
+          ""
+        ],
+        "options": [],
+        "children": [
+          {
+            "key": "",
+            "title": "styleConstants",
+            "description": null,
+            "type": "string",
+            "default": null,
+            "options": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "key": "controlStyles",
+        "title": "Control styles",
+        "description": null,
+        "type": "array",
+        "default": [
+          {
+            "target": "",
+            "styles": [
+              ""
+            ]
+          }
+        ],
+        "options": [],
+        "children": [
+          {
+            "key": "",
+            "title": "controlStyles",
+            "description": null,
+            "type": "object",
+            "default": null,
+            "options": [],
+            "children": [
+              {
+                "key": "target",
+                "title": "Target",
+                "description": null,
+                "type": "string",
+                "default": "",
+                "options": [],
+                "children": []
+              },
+              {
+                "key": "styles",
+                "title": "Styles",
+                "description": null,
+                "type": "array",
+                "default": [
+                  ""
+                ],
+                "options": [],
+                "children": [
+                  {
+                    "key": "",
+                    "title": "styles",
+                    "description": null,
+                    "type": "string",
+                    "default": null,
+                    "options": [],
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "themeResourceVariables",
+        "title": "Resource variables",
+        "description": "Use \"Key=Value\" to override an existing resource with a new value.\nUse \"Key@Dark=Value\" or \"Key@Light=Value\" to define theme-aware resources that can be referenced with {ThemeResource Key} in styles.\nThe \":=\" syntax can be used to set a XAML value. For details, refer to the mod description.",
+        "type": "array",
+        "default": [
+          ""
+        ],
+        "options": [],
+        "children": [
+          {
+            "key": "",
+            "title": "themeResourceVariables",
+            "description": null,
+            "type": "string",
+            "default": null,
+            "options": [],
+            "children": []
+          }
+        ]
+      }
+    ],
+    "architecture": [
+      "x86-64"
+    ],
+    "compilerOptions": "-lcomctl32 -lole32 -loleaut32 -lruntimeobject -lshlwapi"
+  },
+  {
+    "id": "windows-11-start-menu-styler",
+    "name": "Windows 11 Start Menu Styler",
+    "description": "Customize the Start menu with themes contributed by others or create your own",
+    "version": "1.8",
+    "author": "m417z",
+    "license": "",
+    "include": [
+      "StartMenuExperienceHost.exe",
+      "SearchHost.exe",
+      "SearchApp.exe"
+    ],
+    "exclude": [],
+    "settings": [
+      {
+        "key": "theme",
+        "title": "Theme",
+        "description": "Themes are collections of styles. For details about the themes below, or for information about submitting your own theme, refer to the relevant section in the mod details.",
+        "type": "string",
+        "default": "",
+        "options": [
+          {
+            "value": "",
+            "label": "None"
+          },
+          {
+            "value": "TranslucentStartMenu",
+            "label": "TranslucentStartMenu"
+          },
+          {
+            "value": "NoRecommendedSection",
+            "label": "NoRecommendedSection"
+          },
+          {
+            "value": "SideBySide",
+            "label": "SideBySide"
+          },
+          {
+            "value": "SideBySide2",
+            "label": "SideBySide2"
+          },
+          {
+            "value": "SideBySideMinimal",
+            "label": "SideBySideMinimal"
+          },
+          {
+            "value": "Down Aero",
+            "label": "Down Aero"
+          },
+          {
+            "value": "Windows10",
+            "label": "Windows10"
+          },
+          {
+            "value": "Windows10_variant_Minimal",
+            "label": "Windows10 (Minimal)"
+          },
+          {
+            "value": "Windows11_Metro10",
+            "label": "Windows11_Metro10"
+          },
+          {
+            "value": "Fluent2Inspired",
+            "label": "Fluent2Inspired"
+          },
+          {
+            "value": "RosePine",
+            "label": "RosePine"
+          },
+          {
+            "value": "Windows11_Metro10Minimal",
+            "label": "Windows11_Metro10Minimal"
+          },
+          {
+            "value": "Everblush",
+            "label": "Everblush"
+          },
+          {
+            "value": "SunValley",
+            "label": "SunValley"
+          },
+          {
+            "value": "21996",
+            "label": "SunValley (Legacy)"
+          },
+          {
+            "value": "UniMenu",
+            "label": "UniMenu"
+          },
+          {
+            "value": "LegacyFluent",
+            "label": "LegacyFluent"
+          },
+          {
+            "value": "OnlySearch",
+            "label": "OnlySearch"
+          },
+          {
+            "value": "OnlySearch_variant_Minimal",
+            "label": "OnlySearch (Minimal)"
+          },
+          {
+            "value": "WindowGlass",
+            "label": "WindowGlass"
+          },
+          {
+            "value": "Fluid",
+            "label": "Fluid"
+          },
+          {
+            "value": "Oversimplified&Accentuated",
+            "label": "Oversimplified&Accentuated"
+          },
+          {
+            "value": "LiquidGlass2",
+            "label": "LiquidGlass"
+          },
+          {
+            "value": "LiquidGlass",
+            "label": "LiquidGlass (Legacy)"
+          },
+          {
+            "value": "Windows10X",
+            "label": "Windows10X"
+          },
+          {
+            "value": "TintedGlass",
+            "label": "TintedGlass"
+          },
+          {
+            "value": "LayerMicaUI",
+            "label": "LayerMicaUI"
+          },
+          {
+            "value": "Borderless",
+            "label": "Borderless"
+          },
+          {
+            "value": "Command Center",
+            "label": "Command Center"
+          },
+          {
+            "value": "FullScreen",
+            "label": "FullScreen"
+          },
+          {
+            "value": "FrostyGlass",
+            "label": "FrostyGlass"
+          },
+          {
+            "value": "FlyoutStartMenu",
+            "label": "FlyoutStartMenu"
+          },
+          {
+            "value": "OS26 Tahoe App Launcher_variant_DarkCenter",
+            "label": "OS26 Tahoe App Launcher (Dark, Center)"
+          },
+          {
+            "value": "OS26 Tahoe App Launcher_variant_DarkBottom",
+            "label": "OS26 Tahoe App Launcher (Dark, Bottom)"
+          },
+          {
+            "value": "OS26 Tahoe App Launcher_variant_ClearCenter",
+            "label": "OS26 Tahoe App Launcher (Clear, Center)"
+          },
+          {
+            "value": "OS26 Tahoe App Launcher_variant_ClearBottom",
+            "label": "OS26 Tahoe App Launcher (Clear, Bottom)"
+          },
+          {
+            "value": "Raycast",
+            "label": "Raycast"
+          }
+        ],
+        "children": []
+      },
+      {
+        "key": "disableNewStartMenuLayout",
+        "title": "Start menu layout",
+        "description": "Allows to revert to the classic Start menu layout on supported Windows versions, or to select an alternative layout.",
+        "type": "string",
+        "default": "",
+        "options": [
+          {
+            "value": "",
+            "label": "Default for the selected theme"
+          },
+          {
+            "value": "default",
+            "label": "Windows default"
+          },
+          {
+            "value": "disableNewLayoutKeepPhoneLink",
+            "label": "Classic layout (removed in 26100.8524)"
+          },
+          {
+            "value": "legacyClassicLayout",
+            "label": "Legacy classic layout (removed in 26100.8328)"
+          },
+          {
+            "value": "forceNewLayout",
+            "label": "Force new layout (if available)"
+          },
+          {
+            "value": "newLayoutSideBySide",
+            "label": "New layout + side by side"
+          }
+        ],
+        "children": []
+      },
+      {
+        "key": "styleConstants",
+        "title": "Style constants",
+        "description": "Some themes support style constants for customization, such as colors. Refer to the theme page for available constants. For technical details, refer to the mod description.",
+        "type": "array",
+        "default": [
+          ""
+        ],
+        "options": [],
+        "children": [
+          {
+            "key": "",
+            "title": "styleConstants",
+            "description": null,
+            "type": "string",
+            "default": null,
+            "options": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "key": "controlStyles",
+        "title": "Control styles",
+        "description": null,
+        "type": "array",
+        "default": [
+          {
+            "target": "",
+            "styles": [
+              ""
+            ]
+          }
+        ],
+        "options": [],
+        "children": [
+          {
+            "key": "",
+            "title": "controlStyles",
+            "description": null,
+            "type": "object",
+            "default": null,
+            "options": [],
+            "children": [
+              {
+                "key": "target",
+                "title": "Target",
+                "description": null,
+                "type": "string",
+                "default": "",
+                "options": [],
+                "children": []
+              },
+              {
+                "key": "styles",
+                "title": "Styles",
+                "description": null,
+                "type": "array",
+                "default": [
+                  ""
+                ],
+                "options": [],
+                "children": [
+                  {
+                    "key": "",
+                    "title": "styles",
+                    "description": null,
+                    "type": "string",
+                    "default": null,
+                    "options": [],
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "themeResourceVariables",
+        "title": "Resource variables",
+        "description": "Use \"Key=Value\" to override an existing resource with a new value.\nUse \"Key@Dark=Value\" or \"Key@Light=Value\" to define theme-aware resources that can be referenced with {ThemeResource Key} in styles.\nThe \":=\" syntax can be used to set a XAML value. For details, refer to the mod description.",
+        "type": "array",
+        "default": [
+          ""
+        ],
+        "options": [],
+        "children": [
+          {
+            "key": "",
+            "title": "themeResourceVariables",
+            "description": null,
+            "type": "string",
+            "default": null,
+            "options": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "key": "webContentStyles",
+        "title": "Search WebView styles",
+        "description": null,
+        "type": "array",
+        "default": [
+          {
+            "target": "",
+            "styles": [
+              ""
+            ]
+          }
+        ],
+        "options": [],
+        "children": [
+          {
+            "key": "",
+            "title": "webContentStyles",
+            "description": null,
+            "type": "object",
+            "default": null,
+            "options": [],
+            "children": [
+              {
+                "key": "target",
+                "title": "Target",
+                "description": null,
+                "type": "string",
+                "default": "",
+                "options": [],
+                "children": []
+              },
+              {
+                "key": "styles",
+                "title": "Styles",
+                "description": null,
+                "type": "array",
+                "default": [
+                  ""
+                ],
+                "options": [],
+                "children": [
+                  {
+                    "key": "",
+                    "title": "styles",
+                    "description": null,
+                    "type": "string",
+                    "default": null,
+                    "options": [],
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "webContentCustomJs",
+        "title": "Search WebView custom JavaScript code",
+        "description": null,
+        "type": "string",
+        "default": "",
+        "options": [],
+        "children": []
+      }
+    ],
+    "architecture": [
+      "x86-64"
+    ],
+    "compilerOptions": "-lcomctl32 -lole32 -loleaut32 -lruntimeobject -lshlwapi -lversion"
+  },
+  {
+    "id": "windows-11-taskbar-styler",
+    "name": "Windows 11 Taskbar Styler",
+    "description": "Customize the taskbar with themes contributed by others or create your own",
+    "version": "1.11.2",
+    "author": "m417z",
+    "license": "",
+    "include": [
+      "explorer.exe"
+    ],
+    "exclude": [],
+    "settings": [
+      {
+        "key": "theme",
+        "title": "Theme",
+        "description": "Themes are collections of styles. For details about the themes below, or for information about submitting your own theme, refer to the relevant section in the mod details.",
+        "type": "string",
+        "default": "",
+        "options": [
+          {
+            "value": "",
+            "label": "None"
+          },
+          {
+            "value": "TranslucentTaskbar",
+            "label": "TranslucentTaskbar"
+          },
+          {
+            "value": "DockLike",
+            "label": "DockLike"
+          },
+          {
+            "value": "SimplyTransparent",
+            "label": "SimplyTransparent"
+          },
+          {
+            "value": "Squircle",
+            "label": "Squircle"
+          },
+          {
+            "value": "Matter",
+            "label": "Matter"
+          },
+          {
+            "value": "WinXP",
+            "label": "WinXP"
+          },
+          {
+            "value": "WinXP_variant_Zune",
+            "label": "WinXP (Zune)"
+          },
+          {
+            "value": "Bubbles",
+            "label": "Bubbles"
+          },
+          {
+            "value": "RosePine",
+            "label": "RosePine"
+          },
+          {
+            "value": "WinVista",
+            "label": "WinVista"
+          },
+          {
+            "value": "CleanSlate",
+            "label": "CleanSlate"
+          },
+          {
+            "value": "Lucent",
+            "label": "Lucent (Accented Bar)"
+          },
+          {
+            "value": "Lucent_variant_Light",
+            "label": "Lucent (Light Bar)"
+          },
+          {
+            "value": "SunValley",
+            "label": "SunValley"
+          },
+          {
+            "value": "21996Taskbar",
+            "label": "SunValley (Legacy)"
+          },
+          {
+            "value": "BottomDensy",
+            "label": "BottomDensy"
+          },
+          {
+            "value": "BottomDensy_variant_NoInd",
+            "label": "BottomDensy (NoInd)"
+          },
+          {
+            "value": "TaskbarXII",
+            "label": "TaskbarXII"
+          },
+          {
+            "value": "xdark",
+            "label": "xdark"
+          },
+          {
+            "value": "Windows7",
+            "label": "Windows7"
+          },
+          {
+            "value": "Aeris",
+            "label": "Aeris"
+          },
+          {
+            "value": "Plasma",
+            "label": "Plasma"
+          },
+          {
+            "value": "WindowGlass",
+            "label": "WindowGlass"
+          },
+          {
+            "value": "WindowGlass_variant_Split",
+            "label": "WindowGlass (Split)"
+          },
+          {
+            "value": "WindowGlass_variant_FullLength",
+            "label": "WindowGlass (Full-Length)"
+          },
+          {
+            "value": "Surface",
+            "label": "Surface"
+          },
+          {
+            "value": "Oversimplified&Accentuated",
+            "label": "Oversimplified&Accentuated"
+          },
+          {
+            "value": "Luminosity_variant_Dock",
+            "label": "Luminosity (Dock)"
+          },
+          {
+            "value": "Luminosity_variant_Classic",
+            "label": "Luminosity (Classic)"
+          },
+          {
+            "value": "Luminosity_variant_Compact",
+            "label": "Luminosity (Compact)"
+          },
+          {
+            "value": "LayerMicaUI",
+            "label": "LayerMicaUI"
+          },
+          {
+            "value": "Fluid",
+            "label": "Fluid"
+          },
+          {
+            "value": "TintedGlass",
+            "label": "TintedGlass"
+          },
+          {
+            "value": "TaskbarToStatusbar",
+            "label": "TaskbarToStatusbar"
+          },
+          {
+            "value": "UltraWideFriendly",
+            "label": "UltraWideFriendly"
+          },
+          {
+            "value": "LiquidGlass2",
+            "label": "LiquidGlass"
+          },
+          {
+            "value": "LiquidGlass",
+            "label": "LiquidGlass (Legacy)"
+          },
+          {
+            "value": "LiquidGlass_variant_Alternate",
+            "label": "LiquidGlass (Legacy - Alternate)"
+          },
+          {
+            "value": "Borderless",
+            "label": "Borderless"
+          },
+          {
+            "value": "Command_Center",
+            "label": "Command Center"
+          },
+          {
+            "value": "FluentGlass",
+            "label": "FluentGlass"
+          },
+          {
+            "value": "OS26_Liquid_Glass_variant_ClearMacDock",
+            "label": "OS26 Liquid Glass (Clear MacDock)"
+          },
+          {
+            "value": "OS26_Liquid_Glass_variant_ClearMacDockCompact",
+            "label": "OS26 Liquid Glass (Clear MacDock Compact)"
+          },
+          {
+            "value": "OS26_Liquid_Glass_variant_ClearTaskbar",
+            "label": "OS26 Liquid Glass (Clear Taskbar)"
+          },
+          {
+            "value": "OS26_Liquid_Glass_variant_DarkMacDock",
+            "label": "OS26 Liquid Glass (Dark MacDock)"
+          },
+          {
+            "value": "OS26_Liquid_Glass_variant_DarkMacDockCompact",
+            "label": "OS26 Liquid Glass (Dark MacDock Compact)"
+          },
+          {
+            "value": "OS26_Liquid_Glass_variant_DarkTaskbar",
+            "label": "OS26 Liquid Glass (Dark Taskbar)"
+          },
+          {
+            "value": "FrostyGlass",
+            "label": "FrostyGlass"
+          },
+          {
+            "value": "FrostedAcrylic",
+            "label": "FrostedAcrylic"
+          },
+          {
+            "value": "Pills",
+            "label": "Pills"
+          },
+          {
+            "value": "Blob",
+            "label": "Blob"
+          },
+          {
+            "value": "Minecraft_Hotbar",
+            "label": "Minecraft Hotbar"
+          },
+          {
+            "value": "One_UI_8_5_variant_Dock",
+            "label": "One UI 8.5 (Dock)"
+          },
+          {
+            "value": "One_UI_8_5_variant_Taskbar",
+            "label": "One UI 8.5 (Taskbar)"
+          }
+        ],
+        "children": []
+      },
+      {
+        "key": "styleConstants",
+        "title": "Style constants",
+        "description": "Some themes support style constants for customization, such as colors. Refer to the theme page for available constants. For technical details, refer to the mod description.",
+        "type": "array",
+        "default": [
+          ""
+        ],
+        "options": [],
+        "children": [
+          {
+            "key": "",
+            "title": "styleConstants",
+            "description": null,
+            "type": "string",
+            "default": null,
+            "options": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "key": "controlStyles",
+        "title": "Control styles",
+        "description": null,
+        "type": "array",
+        "default": [
+          {
+            "target": "",
+            "styles": [
+              ""
+            ]
+          }
+        ],
+        "options": [],
+        "children": [
+          {
+            "key": "",
+            "title": "controlStyles",
+            "description": null,
+            "type": "object",
+            "default": null,
+            "options": [],
+            "children": [
+              {
+                "key": "target",
+                "title": "Target",
+                "description": null,
+                "type": "string",
+                "default": "",
+                "options": [],
+                "children": []
+              },
+              {
+                "key": "styles",
+                "title": "Styles",
+                "description": null,
+                "type": "array",
+                "default": [
+                  ""
+                ],
+                "options": [],
+                "children": [
+                  {
+                    "key": "",
+                    "title": "styles",
+                    "description": null,
+                    "type": "string",
+                    "default": null,
+                    "options": [],
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "themeResourceVariables",
+        "title": "Resource variables",
+        "description": "Use \"Key=Value\" to override an existing resource with a new value.\nUse \"Key@Dark=Value\" or \"Key@Light=Value\" to define theme-aware resources that can be referenced with {ThemeResource Key} in styles.\nThe \":=\" syntax can be used to set a XAML value. For details, refer to the mod description.",
+        "type": "array",
+        "default": [
+          ""
+        ],
+        "options": [],
+        "children": [
+          {
+            "key": "",
+            "title": "themeResourceVariables",
+            "description": null,
+            "type": "string",
+            "default": null,
+            "options": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "key": "clickThroughTaskbar",
+        "title": "Click-through taskbar",
+        "description": "Make the empty parts of the taskbar click-through. Only the area with the taskbar buttons and the system tray stays visible and clickable. Mainly useful for dock themes such as DockLike.",
+        "type": "bool",
+        "default": false,
+        "options": [],
+        "children": []
+      },
+      {
+        "key": "xamlDiagnosticsHandling",
+        "title": "XAML diagnostics consumer handling",
+        "description": "How to handle other programs that try to use XAML diagnostics. There can only be one consumer at a time. Block will prevent other programs from using it, which might break them. Allow will let them use it, which might break this mod.",
+        "type": "string",
+        "default": "alert",
+        "options": [
+          {
+            "value": "alert",
+            "label": "Alert (prompt before blocking)"
+          },
+          {
+            "value": "block",
+            "label": "Block other consumers"
+          },
+          {
+            "value": "allow",
+            "label": "Allow other consumers"
+          }
+        ],
+        "children": []
+      }
+    ],
+    "architecture": [
+      "x86-64"
+    ],
+    "compilerOptions": "-lcomctl32 -lgdi32 -lole32 -loleaut32 -lruntimeobject -lshlwapi"
+  },
+  {
+    "id": "windows-animations",
+    "name": "Windows Animations",
+    "description": "Smooth minimize, restore, close, switch animations for windows.",
+    "version": "1.3.7",
+    "author": "ReDrag",
+    "license": "MIT",
+    "include": [
+      "*"
+    ],
+    "exclude": [
+      "TextInputHost.exe",
+      "ShellExperienceHost.exe",
+      "StartMenuExperienceHost.exe",
+      "SearchHost.exe",
+      "dwm.exe",
+      "mmc.exe",
+      "git.exe",
+      "git-remote-https.exe",
+      "AudioCaptureService.exe",
+      "AIVisualPIPESvr.exe",
+      "GimateServiceHelper.exe",
+      "NVIDIA Web Helper.exe"
+    ],
+    "settings": [
+      {
+        "key": "minimize_restore",
+        "title": "Minimize, restore, and launch",
+        "description": "Configure animations for minimizing, restoring, and opening windows.",
+        "type": "object",
+        "default": {
+          "minimize_animation": true,
+          "restore_animation": true,
+          "launch_animation": false,
+          "random_effect": false,
+          "effect_style": "genie",
+          "duration_ms": 360,
+          "unhide_taskbar": false,
+          "unhide_duration_ms": 450,
+          "show_desktop_top_window_only": false,
+          "gpu_acceleration": true
+        },
+        "options": [],
+        "children": [
+          {
+            "key": "minimize_animation",
+            "title": "Animate minimizing",
+            "description": "Animate windows as they minimize to the taskbar.",
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "restore_animation",
+            "title": "Animate restoring",
+            "description": "Animate windows as they return from the taskbar.",
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "launch_animation",
+            "title": "Animate app launches",
+            "description": "Disabled by default. Enable to use the restore animation when an application window first opens. Firefox-family browsers such as Firefox and Waterfox use an alpha-only compatibility path for their startup window that preserves session restore while keeping the launch animation. Some apps that open their window asynchronously show it without a launch animation. Windows hidden to the tray still become visible normally when reopened.",
+            "type": "bool",
+            "default": false,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "random_effect",
+            "title": "Shuffle animation styles",
+            "description": "Use one session-wide shuffled cycle shared by every app. Play every effect once before starting a new cycle, and never join consecutive cycles on the same effect. Each restore or animated launch selects the next global effect, and the following minimize reuses it. A minimize without an earlier animated restore selects an effect for itself. Rapid reversals keep the same effect. When enabled, the Animation style setting below is ignored.",
+            "type": "bool",
+            "default": false,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "effect_style",
+            "title": "Animation style",
+            "description": "Choose the effect used for minimizing and restoring windows. Ignored while shuffling is enabled.",
+            "type": "string",
+            "default": "genie",
+            "options": [
+              {
+                "value": "genie",
+                "label": "Genie — Taskbar suck"
+              },
+              {
+                "value": "windows10",
+                "label": "Windows 10 — Collapse to taskbar"
+              },
+              {
+                "value": "ink_splash",
+                "label": "Ink Splash — Organic blot"
+              },
+              {
+                "value": "scorch",
+                "label": "Scorch — Corner burn"
+              },
+              {
+                "value": "splinter",
+                "label": "Splinter — Center crack"
+              },
+              {
+                "value": "mirage",
+                "label": "Mirage — Wavy shimmer"
+              },
+              {
+                "value": "stipple",
+                "label": "Stipple — Dotted bloom"
+              },
+              {
+                "value": "swell",
+                "label": "Swell — Expand and fade"
+              }
+            ],
+            "children": []
+          },
+          {
+            "key": "duration_ms",
+            "title": "Duration (ms)",
+            "description": "Base animation duration, from 200 to 1400 ms. Non-Genie effects apply a small pacing adjustment. Windows 10 style ignores this setting and uses a fixed system-like timing.",
+            "type": "int",
+            "default": 360,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "unhide_taskbar",
+            "title": "Reveal the taskbar during Genie",
+            "description": "When taskbar auto-hide is enabled, keep an already visible or hovered taskbar above the Genie effect without changing focus. If it is hidden, briefly reveal it and defer the real minimize until the animation finishes. Off by default. No effect on other animation styles.",
+            "type": "bool",
+            "default": false,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "unhide_duration_ms",
+            "title": "Taskbar reveal duration (ms)",
+            "description": "How long to keep the taskbar revealed before the deferred Genie minimize commits, from 0 to 5000 ms.",
+            "type": "int",
+            "default": 450,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "show_desktop_top_window_only",
+            "title": "Optimize Show Desktop",
+            "description": "Disabled keeps the classic behavior and custom-animates eligible windows in sequence during Show Desktop. Enable this to bypass the mod's minimize and restore animations for Show Desktop, including three-finger touchpad gestures, and let Windows animate the entire batch natively. Individual taskbar and title-bar minimize/restore operations remain animated. Operations immediately after Show Desktop can also use native animations for up to 1.5 seconds, or up to 2 seconds when the mod detects Show Desktop through the Win+D keyboard shortcut.",
+            "type": "bool",
+            "default": false,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "gpu_acceleration",
+            "title": "Hybrid GPU acceleration",
+            "description": "Use D3D11 with DirectComposition for warmed, compatible restore and launch animations. Normal minimize animations intentionally use the optimized CPU renderer because it is faster and avoids native taskbar-state flicker. Rapid reversals keep the renderer already in use. Unsupported hardware, Remote Desktop, incompatible processes such as UniKey, initialization failure, or device loss falls back to CPU. Disable this setting to force CPU for the entire group. See the mod README for the full routing details.",
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "key": "close",
+        "title": "Close",
+        "description": "Configure the effects played when windows close or hide (system tray app).",
+        "type": "object",
+        "default": {
+          "close_animation": true,
+          "hide_as_close": false,
+          "random_effect": false,
+          "effect_style": "thanos",
+          "duration_ms": 630,
+          "shatter_block_size": 5,
+          "gpu_acceleration": true
+        },
+        "options": [],
+        "children": [
+          {
+            "key": "close_animation",
+            "title": "Animate closing",
+            "description": "Play a cinematic effect when an application window closes.",
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "hide_as_close",
+            "title": "Animate windows hidden to the tray",
+            "description": "Disabled by default. Enable to animate apps such as Discord, Steam, and Telegram when they hide their window instead of closing it. This can also animate splash screens, such as the Discord updater, or windows hidden automatically by an app, such as the Google Chrome profile picker. Brief Tauri show/hide normalization during startup or tray restoration is excluded from close animation so it doesn't play a false close effect.",
+            "type": "bool",
+            "default": false,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "random_effect",
+            "title": "Shuffle animation styles",
+            "description": "Use one session-wide shuffled cycle shared by every app. Play every close effect once before starting a new cycle, and never join consecutive cycles on the same effect. Closing and reopening an app continues the same global cycle. When enabled, the Animation style setting below is ignored.",
+            "type": "bool",
+            "default": false,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "effect_style",
+            "title": "Animation style",
+            "description": "Choose the effect used when closing a window. Ignored while shuffling is enabled.",
+            "type": "string",
+            "default": "thanos",
+            "options": [
+              {
+                "value": "shatter",
+                "label": "Square Shatter — Explosion"
+              },
+              {
+                "value": "thanos",
+                "label": "Thanos Snap — Disintegration wave"
+              },
+              {
+                "value": "perlin",
+                "label": "Perlin Dissolve — Acid burn"
+              },
+              {
+                "value": "glitch",
+                "label": "Cyber Glitch — Digital teleport"
+              },
+              {
+                "value": "tv_off",
+                "label": "Retro TV Off — CRT power-down"
+              },
+              {
+                "value": "pixel_melt",
+                "label": "Pixel Melt — Dripping paint"
+              }
+            ],
+            "children": []
+          },
+          {
+            "key": "duration_ms",
+            "title": "Duration (ms)",
+            "description": "Base close animation duration, from 50 to 5000 ms. Some effects adjust their pacing. Usually the closing or hiding app's UI thread waits for completion (only sent messages are pumped). Compatible Excel closes with another workbook window open wait only for the first animation frame; the last window still waits for completion.",
+            "type": "int",
+            "default": 630,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "shatter_block_size",
+            "title": "Dust and shatter block size (px)",
+            "description": "Particle size, from 1 to 100 px. The 1 px setting uses specialized single-pixel paths on both renderers; values from 2 to 4 use dense quad fields and can be especially demanding on 4K displays.",
+            "type": "int",
+            "default": 5,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "gpu_acceleration",
+            "title": "Hybrid GPU acceleration",
+            "description": "Use D3D11 only for very dense Thanos or Perlin closes: 1 px blocks on windows with at least 1.5 million source pixels. Other close effects and lighter workloads intentionally use the optimized CPU renderer because layered GPU synchronization costs more. File Explorer and other backdrop-sensitive windows, Remote Desktop, incompatible processes, unavailable hardware, initialization failure, or device loss also use CPU. Disable this setting to force CPU for every close. See the mod README for the full routing details.",
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "key": "window_switch",
+        "title": "Window switch",
+        "description": "Configure the animation used when selecting a window through Alt+Tab.",
+        "type": "object",
+        "default": {
+          "switch_animation": true,
+          "duration_ms": 200
+        },
+        "options": [],
+        "children": [
+          {
+            "key": "switch_animation",
+            "title": "Animate window switching",
+            "description": "Play a scale-and-fade animation when switching windows with Alt+Tab, or through confirmed selections in compatible Simple Window Switcher builds, including touchpad gestures.",
+            "type": "bool",
+            "default": true,
+            "options": [],
+            "children": []
+          },
+          {
+            "key": "duration_ms",
+            "title": "Duration (ms)",
+            "description": "Window-switch animation duration, from 50 to 1000 ms.",
+            "type": "int",
+            "default": 200,
+            "options": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "key": "diagnostics",
+        "title": "Diagnostics",
+        "description": "Optional measurements used when diagnosing renderer performance.",
+        "type": "object",
+        "default": {
+          "performance_telemetry": false
+        },
+        "options": [],
+        "children": [
+          {
+            "key": "performance_telemetry",
+            "title": "Log performance telemetry",
+            "description": "Disabled by default. Write one compact performance summary after each minimize, restore, launch, or close animation and enable supporting animation-start, renderer-routing, taskbar-lookup, reversal, settings, and GPU-lifecycle events. CPU samples split canvas clearing, effect rendering, and layered-window presentation. No per-frame messages are written. Enable this only while collecting measurements, then disable it to keep the log concise.",
+            "type": "bool",
+            "default": false,
+            "options": [],
+            "children": []
+          }
+        ]
+      }
+    ],
+    "architecture": [],
+    "compilerOptions": "-ladvapi32 -ld3d11 -ldcomp -ldwmapi -ldxgi -lgdi32 -lole32 -loleaut32 -lshell32 -luuid -luser32"
+  }
+]

@@ -1,0 +1,111 @@
+<Window x:Class="Themify.App.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:Themify.App"
+    Title="Themify">
+    <Grid x:Name="Root" Background="{ThemeResource TfBgBrush}">
+        <Grid.KeyboardAccelerators>
+            <KeyboardAccelerator Modifiers="Control" Key="K" Invoked="OnSearchAccelerator" />
+        </Grid.KeyboardAccelerators>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="44" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <!-- Custom title bar -->
+        <Grid x:Name="TitleBar" Padding="16,0,140,0">
+            <StackPanel Orientation="Horizontal" Spacing="10" VerticalAlignment="Center">
+                <Border Width="22" Height="22" CornerRadius="7" Background="{StaticResource TfAccentBrush}">
+                    <FontIcon Glyph="&#xE790;" FontSize="12" Foreground="White" />
+                </Border>
+                <TextBlock Text="Themify" FontWeight="SemiBold" FontSize="13" VerticalAlignment="Center" Foreground="{ThemeResource TfTextPrimaryBrush}" />
+                <TextBlock Text="Your Windows. Your Experience." FontSize="12" VerticalAlignment="Center" Foreground="{ThemeResource TfTextTertiaryBrush}" />
+            </StackPanel>
+        </Grid>
+
+        <NavigationView x:Name="Nav" Grid.Row="1" PaneDisplayMode="Left" OpenPaneLength="256"
+                        IsBackButtonVisible="Collapsed" IsSettingsVisible="False" IsPaneToggleButtonVisible="False"
+                        IsTitleBarAutoPaddingEnabled="False" SelectionChanged="OnNavSelectionChanged">
+            <NavigationView.PaneHeader>
+                <Grid Margin="12,4,12,12" Width="232">
+                    <AutoSuggestBox x:Name="Search" PlaceholderText="Search" QueryIcon="Find"
+                                    AutomationProperties.Name="Search (Ctrl+K)"
+                                    TextChanged="OnSearchTextChanged" SuggestionChosen="OnSearchChosen" QuerySubmitted="OnSearchSubmitted"
+                                    UpdateTextOnSelect="False">
+                        <AutoSuggestBox.ItemTemplate>
+                            <DataTemplate x:DataType="local:SearchResult">
+                                <Grid ColumnSpacing="10" Padding="0,4">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="Auto" />
+                                        <ColumnDefinition />
+                                    </Grid.ColumnDefinitions>
+                                    <FontIcon Glyph="{x:Bind Glyph}" FontSize="14" Foreground="{ThemeResource TfTextSecondaryBrush}" />
+                                    <StackPanel Grid.Column="1">
+                                        <TextBlock Text="{x:Bind Title}" TextTrimming="CharacterEllipsis" />
+                                        <TextBlock Text="{x:Bind Kind}" Style="{StaticResource TfCaptionText}" />
+                                    </StackPanel>
+                                </Grid>
+                            </DataTemplate>
+                        </AutoSuggestBox.ItemTemplate>
+                    </AutoSuggestBox>
+                    <Border Style="{StaticResource TfKeyChip}" HorizontalAlignment="Right" VerticalAlignment="Center" Margin="0,0,36,0"
+                            IsHitTestVisible="False" x:Name="KeyChip">
+                        <TextBlock Text="Ctrl K" FontSize="11" Foreground="{ThemeResource TfTextSecondaryBrush}" />
+                    </Border>
+                </Grid>
+            </NavigationView.PaneHeader>
+            <NavigationView.MenuItems>
+                <NavigationViewItem Content="Dashboard" Tag="dashboard"><NavigationViewItem.Icon><FontIcon Glyph="&#xE80F;" /></NavigationViewItem.Icon></NavigationViewItem>
+                <NavigationViewItem Content="Theme Library" Tag="library"><NavigationViewItem.Icon><FontIcon Glyph="&#xE8F1;" /></NavigationViewItem.Icon></NavigationViewItem>
+                <NavigationViewItem Content="Theme Editor" Tag="editor"><NavigationViewItem.Icon><FontIcon Glyph="&#xE790;" /></NavigationViewItem.Icon></NavigationViewItem>
+                <NavigationViewItem Content="Components" Tag="components"><NavigationViewItem.Icon><FontIcon Glyph="&#xF0E2;" /></NavigationViewItem.Icon></NavigationViewItem>
+                <NavigationViewItem Content="Desktop Utilities" Tag="utilities"><NavigationViewItem.Icon><FontIcon Glyph="&#xE9A9;" /></NavigationViewItem.Icon></NavigationViewItem>
+                <NavigationViewItem Content="Automation" Tag="automation"><NavigationViewItem.Icon><FontIcon Glyph="&#xE945;" /></NavigationViewItem.Icon></NavigationViewItem>
+                <NavigationViewItem Content="Modules" Tag="modules"><NavigationViewItem.Icon><FontIcon Glyph="&#xE74C;" /></NavigationViewItem.Icon></NavigationViewItem>
+                <NavigationViewItem Content="Backup &amp; Restore" Tag="backup"><NavigationViewItem.Icon><FontIcon Glyph="&#xE777;" /></NavigationViewItem.Icon></NavigationViewItem>
+            </NavigationView.MenuItems>
+            <NavigationView.FooterMenuItems>
+                <NavigationViewItem Content="Settings" Tag="settings"><NavigationViewItem.Icon><FontIcon Glyph="&#xE713;" /></NavigationViewItem.Icon></NavigationViewItem>
+            </NavigationView.FooterMenuItems>
+
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="*" />
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
+                <Frame x:Name="ContentFrame" />
+
+                <!-- Persistent preview bar -->
+                <Border x:Name="PreviewBar" Grid.Row="1" Visibility="Collapsed" Margin="24,0,24,20" Padding="16,12"
+                        CornerRadius="14" BorderThickness="1" BorderBrush="{ThemeResource TfStrokeStrongBrush}" Background="{ThemeResource TfSurface2Brush}">
+                    <Grid ColumnSpacing="16">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <Grid Width="44" Height="44">
+                            <ProgressRing x:Name="CountdownRing" Width="44" Height="44" IsIndeterminate="False" Minimum="0" Maximum="15" Value="15" />
+                            <TextBlock x:Name="CountdownText" HorizontalAlignment="Center" VerticalAlignment="Center" FontWeight="SemiBold" FontSize="14" />
+                            <FontIcon x:Name="ResultIcon" FontSize="20" Visibility="Collapsed" />
+                        </Grid>
+                        <StackPanel Grid.Column="1" VerticalAlignment="Center" Spacing="2">
+                            <StackPanel Orientation="Horizontal" Spacing="8">
+                                <TextBlock x:Name="PreviewTitle" Style="{StaticResource TfSubtitleText}" />
+                                <ContentPresenter x:Name="PreviewBadgeHost" VerticalAlignment="Center" />
+                            </StackPanel>
+                            <TextBlock x:Name="PreviewMessage" Style="{StaticResource TfSecondaryText}" />
+                        </StackPanel>
+                        <StackPanel Grid.Column="2" Orientation="Horizontal" Spacing="8" VerticalAlignment="Center">
+                            <Button x:Name="RevertButton" Content="Revert" Style="{StaticResource TfButton}" Click="OnRevert" />
+                            <Button x:Name="KeepButton" Content="Keep changes" Style="{StaticResource TfAccentButton}" Click="OnKeep" />
+                            <Button x:Name="DismissButton" Style="{StaticResource TfIconButton}" Click="OnDismiss" AutomationProperties.Name="Dismiss" ToolTipService.ToolTip="Dismiss">
+                                <FontIcon Glyph="&#xE711;" FontSize="12" />
+                            </Button>
+                        </StackPanel>
+                    </Grid>
+                </Border>
+            </Grid>
+        </NavigationView>
+    </Grid>
+</Window>

@@ -1,0 +1,126 @@
+<Page x:Class="Themify.App.Pages.EditorPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:c="using:Themify.App.Controls">
+    <Page.KeyboardAccelerators>
+        <KeyboardAccelerator Modifiers="Control" Key="Z" Invoked="OnUndoKey" />
+        <KeyboardAccelerator Modifiers="Control" Key="Y" Invoked="OnRedoKey" />
+        <KeyboardAccelerator Modifiers="Control" Key="S" Invoked="OnSaveKey" />
+    </Page.KeyboardAccelerators>
+    <Grid>
+        <Grid x:Name="EditorRoot" Padding="24,16,24,16" RowSpacing="12">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+
+            <!-- Header + toolbar -->
+            <Grid ColumnSpacing="12">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+                <StackPanel Spacing="2">
+                    <StackPanel Orientation="Horizontal" Spacing="10">
+                        <TextBox x:Name="NameBox" FontSize="22" FontWeight="SemiBold" MinWidth="260" BorderThickness="0" Background="Transparent"
+                                 LostFocus="OnNameCommitted" AutomationProperties.Name="Theme name" />
+                        <c:StatusBadge x:Name="DirtyBadge" />
+                    </StackPanel>
+                    <TextBlock x:Name="SubTitle" Style="{StaticResource TfCaptionText}" Margin="12,0,0,0" />
+                </StackPanel>
+                <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="6" VerticalAlignment="Center">
+                    <Button x:Name="UndoButton" Style="{StaticResource TfIconButton}" Click="OnUndo" AutomationProperties.Name="Undo (Ctrl+Z)" ToolTipService.ToolTip="Undo (Ctrl+Z)"><FontIcon Glyph="&#xE7A7;" FontSize="14" /></Button>
+                    <Button x:Name="RedoButton" Style="{StaticResource TfIconButton}" Click="OnRedo" AutomationProperties.Name="Redo (Ctrl+Y)" ToolTipService.ToolTip="Redo (Ctrl+Y)"><FontIcon Glyph="&#xE7A6;" FontSize="14" /></Button>
+                    <Button Style="{StaticResource TfIconButton}" Click="OnHistory" AutomationProperties.Name="Theme history" ToolTipService.ToolTip="History"><FontIcon Glyph="&#xE81C;" FontSize="14" /></Button>
+                    <ToggleButton x:Name="CompareToggle" Click="OnCompareToggled" AutomationProperties.Name="Compare with saved" ToolTipService.ToolTip="Side-by-side compare" Width="36" Height="36" Padding="0" Background="Transparent" BorderThickness="0">
+                        <FontIcon Glyph="&#xE89F;" FontSize="14" />
+                    </ToggleButton>
+                    <Button Style="{StaticResource TfIconButton}" AutomationProperties.Name="More actions" ToolTipService.ToolTip="More">
+                        <FontIcon Glyph="&#xE712;" FontSize="14" />
+                        <Button.Flyout>
+                            <MenuFlyout>
+                                <MenuFlyoutItem Text="Duplicate…" Click="OnDuplicate"><MenuFlyoutItem.Icon><FontIcon Glyph="&#xE8C8;" /></MenuFlyoutItem.Icon></MenuFlyoutItem>
+                                <MenuFlyoutItem Text="Import…" Click="OnImport"><MenuFlyoutItem.Icon><FontIcon Glyph="&#xE8B5;" /></MenuFlyoutItem.Icon></MenuFlyoutItem>
+                                <MenuFlyoutItem Text="Export…" Click="OnExport"><MenuFlyoutItem.Icon><FontIcon Glyph="&#xEDE1;" /></MenuFlyoutItem.Icon></MenuFlyoutItem>
+                            </MenuFlyout>
+                        </Button.Flyout>
+                    </Button>
+                    <Border Style="{StaticResource TfSegmentHost}" Margin="6,0">
+                        <StackPanel Orientation="Horizontal">
+                            <RadioButton x:Name="StandardMode" Content="Standard" GroupName="edmode" Style="{StaticResource TfSegment}" Checked="OnModeChanged" />
+                            <RadioButton x:Name="AdvancedMode" Content="Advanced" GroupName="edmode" Style="{StaticResource TfSegment}" Checked="OnModeChanged" />
+                        </StackPanel>
+                    </Border>
+                    <Button x:Name="SaveButton" Content="Save" Style="{StaticResource TfButton}" Click="OnSave" />
+                    <Button Content="Apply" Style="{StaticResource TfButton}" Click="OnApply" />
+                    <Button Content="Try on Desktop" Style="{StaticResource TfAccentButton}" Click="OnTryOn" />
+                </StackPanel>
+            </Grid>
+
+            <!-- Scope + notices -->
+            <Grid Grid.Row="1" ColumnSpacing="8">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition />
+                </Grid.ColumnDefinitions>
+                <ComboBox x:Name="ScopeBox" MinWidth="300" SelectionChanged="OnScopeChanged" Header="Edit scope" AutomationProperties.Name="Edit scope" />
+                <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="4" VerticalAlignment="Bottom">
+                    <Button Style="{StaticResource TfIconButton}" Click="OnAddAppRule" AutomationProperties.Name="Add per-app rule" ToolTipService.ToolTip="Add per-app rule"><FontIcon Glyph="&#xE710;" FontSize="13" /></Button>
+                    <Button x:Name="RemoveRuleButton" Style="{StaticResource TfIconButton}" Click="OnRemoveScope" AutomationProperties.Name="Remove this override" ToolTipService.ToolTip="Remove this override"><FontIcon Glyph="&#xE74D;" FontSize="13" /></Button>
+                </StackPanel>
+                <TextBlock x:Name="ScopeNote" Grid.Column="2" Style="{StaticResource TfCaptionText}" VerticalAlignment="Bottom" Margin="8,0,0,8" />
+            </Grid>
+
+            <!-- Three panels -->
+            <Grid Grid.Row="2" ColumnSpacing="16">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="210" />
+                    <ColumnDefinition />
+                    <ColumnDefinition Width="360" />
+                </Grid.ColumnDefinitions>
+
+                <Border Style="{StaticResource TfCard}" Padding="8">
+                    <TreeView x:Name="Tree" SelectionMode="Single" ItemInvoked="OnTreeInvoked" AutomationProperties.Name="Component hierarchy" />
+                </Border>
+
+                <Grid Grid.Column="1" RowSpacing="12">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="*" />
+                    </Grid.RowDefinitions>
+                    <Grid x:Name="PreviewGrid" ColumnSpacing="12">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition x:Name="CompareColumn" Width="0" />
+                            <ColumnDefinition />
+                        </Grid.ColumnDefinitions>
+                        <StackPanel x:Name="ComparePane" Spacing="6" Visibility="Collapsed">
+                            <TextBlock x:Name="CompareLabel" Style="{StaticResource TfCaptionText}" />
+                            <Border CornerRadius="12" BorderThickness="1" BorderBrush="{ThemeResource TfStrokeBrush}">
+                                <c:DesktopPreview x:Name="ComparePreview" />
+                            </Border>
+                        </StackPanel>
+                        <StackPanel Grid.Column="1" Spacing="6">
+                            <TextBlock x:Name="EditedLabel" Text="Live preview — click a surface to edit it" Style="{StaticResource TfCaptionText}" />
+                            <Border CornerRadius="12" BorderThickness="1" BorderBrush="{ThemeResource TfStrokeBrush}">
+                                <c:DesktopPreview x:Name="Preview" Interactive="True" ComponentClicked="OnSurfaceClicked" />
+                            </Border>
+                        </StackPanel>
+                    </Grid>
+                    <InfoBar x:Name="ConflictBar" Grid.Row="1" Severity="Warning" IsClosable="False" Title="Cross-component conflicts" />
+                    <InfoBar x:Name="BuiltInBar" Grid.Row="2" Severity="Informational" IsClosable="False" VerticalAlignment="Top"
+                             Title="Built-in theme" Message="Built-in themes are read-only. Saving creates your own copy." />
+                </Grid>
+
+                <Border Grid.Column="2" Style="{StaticResource TfCard}" Padding="0">
+                    <ScrollViewer x:Name="InspectorScroll">
+                        <StackPanel x:Name="Inspector" Padding="16" Spacing="4" />
+                    </ScrollViewer>
+                </Border>
+            </Grid>
+        </Grid>
+        <c:StateView x:Name="State" ActionClicked="OnStateAction" />
+    </Grid>
+</Page>

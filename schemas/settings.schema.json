@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://themify.local/schemas/settings.schema.json",
+  "title": "Themify app settings (settings.json)",
+  "type": "object",
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "accentColor": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
+    "appTheme": { "enum": ["Dark", "Light", "System"] },
+    "reduceMotion": { "type": "boolean" },
+    "launchAtStartup": { "type": "boolean" },
+    "startMinimizedToTray": { "type": "boolean" },
+    "runDesktopRuntime": { "type": "boolean" },
+    "previewTimeoutSeconds": { "type": "integer", "minimum": 5, "maximum": 120 },
+    "themeStoragePath": { "type": "string" },
+    "checkForUpdates": { "type": "boolean" },
+    "keepDiagnosticLogs": { "type": "boolean" },
+    "logRetentionDays": { "type": "integer", "minimum": 1, "maximum": 365 },
+    "advancedEditorByDefault": { "type": "boolean" },
+    "activeThemeId": { "type": ["string", "null"] }
+  }
+}

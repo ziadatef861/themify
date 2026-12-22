@@ -1,0 +1,11 @@
+bin/
+obj/
+out/
+build/
+.vs/
+*.user
+*.suo
+packages/
+TestResults/
+artifacts/
+tools/llvm-mingw/

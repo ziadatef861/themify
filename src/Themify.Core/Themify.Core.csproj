@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <RootNamespace>Themify.Core</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="Themify.Core.Tests" />
+    <InternalsVisibleTo Include="CatalogGen" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="JsonSchema.Net" Version="7.3.4" />
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="8.0.34" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="..\..\catalog\presets.json" LogicalName="catalog/presets.json" />
+    <EmbeddedResource Include="..\..\catalog\mods.json" LogicalName="catalog/mods.json" />
+    <EmbeddedResource Include="..\..\catalog\builtin-themes.json" LogicalName="catalog/builtin-themes.json" />
+    <EmbeddedResource Include="..\..\schemas\theme.schema.json" LogicalName="schemas/theme.schema.json" />
+    <EmbeddedResource Include="..\..\schemas\settings.schema.json" LogicalName="schemas/settings.schema.json" />
+  </ItemGroup>
+</Project>

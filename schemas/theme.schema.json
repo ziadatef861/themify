@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://themify.local/schemas/theme.schema.json",
+  "title": "Themify theme (theme.json)",
+  "type": "object",
+  "required": ["schemaVersion", "id", "name", "components"],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "id": { "$ref": "#/$defs/id" },
+    "name": { "type": "string", "minLength": 1, "maxLength": 120 },
+    "author": { "type": "string", "maxLength": 120 },
+    "description": { "type": "string", "maxLength": 4000 },
+    "category": { "type": "string", "maxLength": 60 },
+    "tags": { "type": "array", "maxItems": 32, "items": { "type": "string", "maxLength": 40 } },
+    "createdUtc": { "type": "string", "format": "date-time" },
+    "modifiedUtc": { "type": "string", "format": "date-time" },
+    "components": { "$ref": "#/$defs/components" },
+    "monitorOverrides": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["monitorDeviceId", "components"],
+        "additionalProperties": false,
+        "properties": {
+          "monitorDeviceId": { "type": "string", "minLength": 1 },
+          "components": { "$ref": "#/$defs/components" }
+        }
+      }
+    },
+    "appRules": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["processName", "components"],
+        "additionalProperties": false,
+        "properties": {
+          "processName": { "type": "string", "minLength": 1 },
+          "components": { "$ref": "#/$defs/components" }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "id": { "type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$" },
+    "key": { "type": "string", "pattern": "^(native|mod|runtime)[.]\\S+$" },
+    "components": {
+      "type": "object",
+      "propertyNames": { "pattern": "^[A-Za-z][A-Za-z0-9]{0,39}$" },
+      "additionalProperties": { "$ref": "#/$defs/componentConfig" }
+    },
+    "componentConfig": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "presetId": { "type": ["string", "null"], "maxLength": 200 },
+        "properties": {
+          "type": "object",
+          "propertyNames": { "$ref": "#/$defs/key" }
+        },
+        "ownership": {
+          "type": "object",
+          "propertyNames": { "$ref": "#/$defs/key" },
+          "additionalProperties": { "type": "string", "pattern": "^(user|preset:.+)$" }
+        }
+      }
+    }
+  }
+}

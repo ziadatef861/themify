@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Themify — Theme Editor</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#08080A}
+button,select,input{font-family:inherit}
+.row{display:flex;align-items:center;gap:8px;height:32px;padding:0 10px;border-radius:9px;font-size:13px;color:#A1A1AA}
+.fld{display:flex;flex-direction:column;gap:6px;font-size:12px;color:#A1A1AA}
+.ctl{height:34px;border-radius:9px;background:#1C1C21;border:1px solid #2A2A31;color:#F4F4F5;padding:0 10px;font-size:13px}
+</style>
+</helmet>
+<div style="width:1440px;height:900px;box-sizing:border-box;display:flex;flex-direction:column;background:#0E0E11;color:#F4F4F5;font-family:Inter,system-ui,sans-serif;overflow:hidden">
+
+  <div style="height:56px;display:flex;align-items:center;gap:14px;padding:0 20px;border-bottom:1px solid #1F1F25">
+    <span style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:15px">Themify</span>
+    <span style="color:#3F3F46">/</span>
+    <span style="font-size:14px;font-weight:600">Violet Glass</span>
+    <span style="font-size:11px;padding:3px 8px;border-radius:999px;background:#1C1C21;color:#A1A1AA">Draft autosaved</span>
+    <div style="flex:1"></div>
+    <div role="group" aria-label="Editor mode" style="display:flex;border:1px solid #2A2A31;border-radius:10px;overflow:hidden">
+      <button style="height:32px;padding:0 14px;border:0;background:#1F1B2E;color:#F4F4F5;font-size:12px;font-weight:600">Standard</button>
+      <button style="height:32px;padding:0 14px;border:0;background:#16161A;color:#A1A1AA;font-size:12px">Advanced</button>
+    </div>
+    <div role="group" aria-label="History" style="display:flex;border:1px solid #2A2A31;border-radius:10px;overflow:hidden">
+      <button aria-label="Undo" style="width:36px;height:32px;border:0;border-right:1px solid #2A2A31;background:#16161A;color:#F4F4F5"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/></svg></button>
+      <button aria-label="Redo" style="width:36px;height:32px;border:0;border-right:1px solid #2A2A31;background:#16161A;color:#F4F4F5"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m15 14 5-5-5-5"/><path d="M20 9H9a5 5 0 0 0 0 10h3"/></svg></button>
+      <button style="height:32px;padding:0 12px;border:0;background:#16161A;color:#F4F4F5;font-size:12px">Compare</button>
+    </div>
+    <button style="height:36px;padding:0 14px;border-radius:10px;background:#16161A;border:1px solid #2A2A31;color:#F4F4F5;font-size:13px">Save</button>
+    <button style="height:36px;padding:0 16px;border-radius:10px;background:{{accent}};border:0;color:#0E0E11;font-size:13px;font-weight:600">Try on desktop</button>
+  </div>
+
+  <div style="flex:1;display:grid;grid-template-columns:260px minmax(0,1fr) 340px;min-height:0">
+
+    <aside aria-label="Components" style="border-right:1px solid #1F1F25;padding:16px 12px;display:flex;flex-direction:column;gap:2px;overflow:hidden">
+      <div style="font-size:11px;font-weight:600;color:#71717A;padding:0 10px 6px">WINDOWS</div>
+      <div class="row" style="background:#1F1B2E;color:#F4F4F5"><span style="width:6px;height:6px;border-radius:3px;background:{{accent}}"></span>Taskbar<span style="margin-left:auto;font-size:11px;color:#C4B5FD">WindowGlass</span></div>
+      <div class="row"><span style="width:6px;height:6px;border-radius:3px;background:#3F3F46"></span>Start menu<span style="margin-left:auto;font-size:11px">WindowGlass</span></div>
+      <div class="row"><span style="width:6px;height:6px;border-radius:3px;background:#3F3F46"></span>Notification center<span style="margin-left:auto;font-size:11px">WindowGlass</span></div>
+      <div class="row"><span style="width:6px;height:6px;border-radius:3px;background:#3F3F46"></span>Windows &amp; Explorer</div>
+      <div class="row"><span style="width:6px;height:6px;border-radius:3px;background:#3F3F46"></span>Wallpaper</div>
+      <div class="row"><span style="width:6px;height:6px;border-radius:3px;background:#3F3F46"></span>Colors</div>
+      <div class="row"><span style="width:6px;height:6px;border-radius:3px;background:#3F3F46"></span>Cursors &amp; sounds</div>
+      <div class="row"><span style="width:6px;height:6px;border-radius:3px;background:#3F3F46"></span>Animations</div>
+      <div style="font-size:11px;font-weight:600;color:#71717A;padding:14px 10px 6px">DESKTOP</div>
+      <div class="row"><span style="width:6px;height:6px;border-radius:3px;background:#3F3F46"></span>Island</div>
+      <div class="row"><span style="width:6px;height:6px;border-radius:3px;background:#3F3F46"></span>Dock animation</div>
+      <div class="row"><span style="width:6px;height:6px;border-radius:3px;background:#3F3F46"></span>Widgets</div>
+      <div class="row"><span style="width:6px;height:6px;border-radius:3px;background:#3F3F46"></span>Launcher</div>
+    </aside>
+
+    <section aria-label="Desktop preview" style="padding:20px;display:flex;flex-direction:column;gap:14px;min-width:0">
+      <div style="display:flex;align-items:center;gap:10px;font-size:13px;color:#A1A1AA">
+        <span>Monitor</span>
+        <div style="display:flex;border:1px solid #2A2A31;border-radius:9px;overflow:hidden">
+          <button style="height:30px;padding:0 12px;border:0;background:#1C1C21;color:#F4F4F5;font-size:12px">1 · 2560×1440</button>
+          <button style="height:30px;padding:0 12px;border:0;background:#16161A;color:#A1A1AA;font-size:12px">2 · 1920×1080</button>
+        </div>
+        <span style="margin-left:auto">Click any surface to edit it</span>
+      </div>
+      <div style="position:relative;flex:1;border-radius:16px;overflow:hidden;background:#1B1A2B;border:1px solid #232329">
+        <div style="position:absolute;left:-80px;bottom:-200px;width:700px;height:420px;border-radius:50%;background:#2B2450"></div>
+        <div style="position:absolute;right:-120px;bottom:-230px;width:760px;height:440px;border-radius:50%;background:#221D3D"></div>
+        <div style="position:absolute;left:50%;top:14px;transform:translateX(-50%);width:240px;height:34px;border-radius:17px;background:#000;display:flex;align-items:center;gap:10px;padding:0 10px;box-sizing:border-box;font-size:12px;color:#E4E4E7"><span style="width:20px;height:20px;border-radius:6px;background:#8B5CF6"></span>Focus · 18:42 left</div>
+        <div style="position:absolute;left:50%;top:120px;transform:translateX(-50%);width:420px;height:330px;border-radius:18px;background:#24203A;border:1px solid #4A4370;padding:18px;box-sizing:border-box;display:flex;flex-direction:column;gap:14px">
+          <div style="height:32px;border-radius:9px;background:#2F2A4A;font-size:12px;color:#A1A1AA;display:flex;align-items:center;padding:0 12px">Search for apps, settings and documents</div>
+          <div style="font-size:12px;font-weight:600">Pinned</div>
+          <div style="display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px">
+            <span style="height:40px;border-radius:10px;background:#3B82F6"></span><span style="height:40px;border-radius:10px;background:#F59E0B"></span><span style="height:40px;border-radius:10px;background:#22C55E"></span><span style="height:40px;border-radius:10px;background:#E4E4E7"></span><span style="height:40px;border-radius:10px;background:#EC4899"></span><span style="height:40px;border-radius:10px;background:#8B5CF6"></span>
+            <span style="height:40px;border-radius:10px;background:#38343F"></span><span style="height:40px;border-radius:10px;background:#38343F"></span><span style="height:40px;border-radius:10px;background:#38343F"></span><span style="height:40px;border-radius:10px;background:#38343F"></span><span style="height:40px;border-radius:10px;background:#38343F"></span><span style="height:40px;border-radius:10px;background:#38343F"></span>
+          </div>
+        </div>
+        <div style="position:absolute;left:50%;bottom:14px;transform:translateX(-50%);height:48px;padding:0 14px;border-radius:16px;background:#2A2640;outline:2px solid {{accent}};outline-offset:4px;display:flex;align-items:center;gap:10px">
+          <span style="width:28px;height:28px;border-radius:8px;background:#8B5CF6"></span><span style="width:28px;height:28px;border-radius:8px;background:#3B82F6"></span><span style="width:34px;height:34px;border-radius:9px;background:#F59E0B"></span><span style="width:28px;height:28px;border-radius:8px;background:#22C55E"></span><span style="width:28px;height:28px;border-radius:8px;background:#E4E4E7"></span>
+        </div>
+        <span style="position:absolute;left:50%;bottom:72px;transform:translateX(-50%);font-size:11px;font-weight:600;padding:3px 8px;border-radius:6px;background:{{accent}};color:#0E0E11">Taskbar</span>
+      </div>
+    </section>
+
+    <aside aria-label="Properties" style="border-left:1px solid #1F1F25;padding:18px;display:flex;flex-direction:column;gap:16px;overflow:hidden">
+      <div>
+        <div style="font-size:12px;color:#A1A1AA">Component</div>
+        <h2 style="margin:2px 0 0;font-family:'Space Grotesk',sans-serif;font-size:22px;font-weight:600">Taskbar</h2>
+      </div>
+      <label class="fld">Preset
+        <select class="ctl"><option>WindowGlass</option><option>DockLike</option><option>Lucent</option><option>FluentGlass</option></select>
+      </label>
+      <div style="padding:12px;border-radius:12px;background:#2A1F0F;border:1px solid #5C4313;font-size:12px;color:#FCD34D;display:flex;flex-direction:column;gap:8px">
+        <div style="font-weight:600">2 of your edits differ from this preset</div>
+        <div style="color:#E5D3A1">Corner radius and Transparency were set by you. Switching presets keeps them unless you choose otherwise.</div>
+        <div style="display:flex;gap:8px"><button style="height:30px;padding:0 10px;border-radius:8px;background:#5C4313;border:0;color:#FEF3C7;font-size:12px;font-weight:600">Keep mine</button><button style="height:30px;padding:0 10px;border-radius:8px;background:none;border:1px solid #5C4313;color:#FCD34D;font-size:12px">Use preset</button></div>
+      </div>
+      <label class="fld">Alignment
+        <div role="group" style="display:flex;border:1px solid #2A2A31;border-radius:9px;overflow:hidden"><button style="flex:1;height:32px;border:0;background:#16161A;color:#A1A1AA;font-size:12px">Left</button><button style="flex:1;height:32px;border:0;background:#1F1B2E;color:#F4F4F5;font-size:12px;font-weight:600">Center</button></div>
+      </label>
+      <label class="fld"><span style="display:flex;justify-content:space-between">Corner radius <span style="color:#F4F4F5">16 px · yours</span></span><input type="range" min="0" max="24" value="16" aria-label="Corner radius" style="accent-color:{{accent}}"></label>
+      <label class="fld"><span style="display:flex;justify-content:space-between">Transparency <span style="color:#F4F4F5">70% · yours</span></span><input type="range" min="0" max="100" value="70" aria-label="Transparency" style="accent-color:{{accent}}"></label>
+      <div style="display:flex;align-items:center;justify-content:space-between;font-size:13px"><span>Auto-hide</span><span style="font-size:11px;padding:3px 8px;border-radius:999px;background:#14291C;color:#86EFAC">Supported</span></div>
+      <div style="display:flex;align-items:center;justify-content:space-between;font-size:13px"><span>Dock magnification</span><span style="font-size:11px;padding:3px 8px;border-radius:999px;background:#2A1F0F;color:#FCD34D">Experimental · preview only</span></div>
+      <div style="flex:1"></div>
+      <button style="height:36px;border-radius:10px;background:#16161A;border:1px solid #2A2A31;color:#A1A1AA;font-size:13px">Reset taskbar</button>
+    </aside>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#8B5CF6","options":["#8B5CF6","#3B82F6","#F59E0B","#22C55E"]},"$preview":{"width":1440,"height":900}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return { accent: this.props.accent ?? '#8B5CF6' };
+  }
+}
+</script>
+</body>
+</html>
